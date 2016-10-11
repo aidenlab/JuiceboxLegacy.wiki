@@ -40,6 +40,6 @@ The command line tools are very powerful; they include the Arrowhead, HiCCUPS, a
 ```
 8. To extract the data matrices from the .hic file, go to the command prompt.
 9. Type:
-      ~~~~ java -jar juicebox_tools.7.0.jar dump observed KR data/test.hic 1 1 BP 2500000 > chr1.txt ~~~~
+      ~~~~ java -jar juicebox_tools.7.0.jar dump observed KR data/test.hic 1 1 BP 2500000 chr1.txt ~~~~
 10. The file chr1.txt contains the observed matrix of chromosome 1 with 
     KR (Balanced) normalization at 2.5Mb resolution.
