@@ -13,16 +13,16 @@ Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 7. You will see a series of yellow boxes and cyan points loaded. The cyan points denote the exact peaks; therefore, we predict that they will be relatively small. 
 8. These are the contact domains and peaks that we found when analyzing this map. Now let's see what other annotations look like here. Go to the Annotations menu and click Load Basic Annotations again. Click on GM12878 and select the H3K36me3 track and the CTCF track. 
 9. You can line up what you see in the heat map with the tracks. Right click on the heat map and select Enable straight edge. Then move around on the map to see the features lined up with the tracks. 
-10. There are many more functions to explore in Juicebox -- enjoy!  Or try our tutorial next.
+10. There are many more functions to explore in Juicebox -- enjoy!  Or try [our tutorial]() next.
 
 # Quick Start Guide - Juicebox Command Line Tools
 The command line tools are very powerful; they include the Arrowhead, HiCCUPS, and APA algorithms, as well as utilities for manipulating .hic files. This quick start guide shows you how to create a .hic file from your own data using the command line tools and how to extract a contact map. Check out the links to the right for more information.
 
 1. Download the [Juicebox command line tools jar](http://hicfiles.s3.amazonaws.com/internal/juicebox_tools/8.5.16/juicebox_tools.7.0.jar)
 2. Download the [test data set](data/test.txt.gz)
-3. Type: 
-      java -jar juicebox_tools.7.0.jar pre data/test.txt.gz data/test.hic hg19
-    The format of the input txt.gz file is explained here.
+3. Type 
+    java -jar juicebox_tools.7.0.jar pre data/test.txt.gz data/test.hic hg19
+  The format of the input txt.gz file is explained here.
 4. A .hic file should be produced. In Juicebox, click File -> Open.. and then
     click the Local button at the bottom of the dialog. Navigate to the data/ 
     directory and click on test.hic
