@@ -5,8 +5,7 @@ Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 
 # Quick Start Guide - Juicebox
 1. Start by downloading Juicebox for [Windows](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe), [Mac](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg), or simply the [jar](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar)
-2. Watch the video
-<iframe width="1108" height="500" src="https://www.youtube.com/embed/xjNXyeUSfZM" frameborder="0" allowfullscreen></iframe>
+2. Watch [the video](https://www.youtube.com/embed/xjNXyeUSfZM)
 3. Once you've successfully launched Juicebox, click File→Open to load a new Hi-C map. All of the Hi-C maps from our recent papers are available, as well as an archive of other published Hi-C experiments. Click Cell 2014->GM12878->in situ MboI-> combined (4.9B) to open our largest map: the combined primary and replicate GM12878 library.
 4. Click on chromosome 17. This can be done either by selecting 17 x 17 below the Chromosome section on the toolbar and hitting the refresh button, or by clicking on chromosome 17 itself. Using the selector below Normalization, change the normalization to Balanced. Slide the resolution slider to 5 KB.
 5. Use your mouse to pan until your range is roughly 64,500 kb to 69,000 kb. Alternatively, in the Go panel, type 17:64500000-69000000 in both boxes and hit the refresh button. 
@@ -18,6 +17,7 @@ Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 
 # Quick Start Guide - Juicebox Command Line Tools
 The command line tools are very powerful; they include the Arrowhead, HiCCUPS, and APA algorithms, as well as utilities for manipulating .hic files. This quick start guide shows you how to create a .hic file from your own data using the command line tools and how to extract a contact map. Check out the links to the right for more information.
+
 1. Download the [Juicebox command line tools jar](http://hicfiles.s3.amazonaws.com/internal/juicebox_tools/8.5.16/juicebox_tools.7.0.jar)
 2. Download the [test data set](data/test.txt.gz)
 3. Type: 
