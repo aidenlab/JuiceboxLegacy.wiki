@@ -5,7 +5,7 @@ Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 
 # Quick Start Guide - Juicebox
 1. Start by downloading Juicebox for [Windows](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe), [Mac](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg), or simply the [jar](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar)
-2. Watch [the video](https://www.youtube.com/embed/xjNXyeUSfZM)
+2. Watch: [![quick start video](http://img.youtube.com/vi/xjNXyeUSfZM/0.jpg)](http://www.youtube.com/watch?v=xjNXyeUSfZM)
 3. Once you've successfully launched Juicebox, click File→Open to load a new Hi-C map. All of the Hi-C maps from our recent papers are available, as well as an archive of other published Hi-C experiments. Click Cell 2014->GM12878->in situ MboI-> combined (4.9B) to open our largest map: the combined primary and replicate GM12878 library.
 4. Click on chromosome 17. This can be done either by selecting 17 x 17 below the Chromosome section on the toolbar and hitting the refresh button, or by clicking on chromosome 17 itself. Using the selector below Normalization, change the normalization to Balanced. Slide the resolution slider to 5 KB.
 5. Use your mouse to pan until your range is roughly 64,500 kb to 69,000 kb. Alternatively, in the Go panel, type 17:64500000-69000000 in both boxes and hit the refresh button. 
@@ -31,13 +31,13 @@ The command line tools are very powerful; they include the Arrowhead, HiCCUPS, a
 6. To verify everything worked correctly, move your mouse until it hovers over
     the bin at 100mb x 100mb.
 7. The hover text on the right should read:
-```
+      ```
       1:100,000,001-101,000,000
       1:100,000,001-101,000,000
       observed value = 410
       expected value = 339.504
       O/E = 1.208
-```
+      ```
 8. To extract the data matrices from the .hic file, go to the command prompt.
 9. Type:
       `java -jar juicebox_tools.7.0.jar dump observed KR data/test.hic 1 1 BP 2500000 chr1.txt`
