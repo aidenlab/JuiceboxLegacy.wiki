@@ -1,3 +1,6 @@
+<p align=center>
+<img src="https://github.com/theaidenlab/juicebox/wiki/images/logo.png" alt="JuiceboxLogo" align=center /> 
+</p>
 Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 * visualize Hi-C experiments together with genes, other Seq data, two dimensional features (loops/domains), and more
 * create your own .hic files from your own data to analyze and visualize
@@ -8,7 +11,8 @@ Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 2. Watch the video:
 
    <a href="http://www.youtube.com/watch?feature=player_embedded&v=xjNXyeUSfZM" target="_blank"><img src="http://img.youtube.com/vi/xjNXyeUSfZM/0.jpg" alt="Juicebox quick start video" width="400"  border="10" /></a>
-3. Once you've successfully launched Juicebox, click File→Open to load a new Hi-C map. All of the Hi-C maps from our recent papers are available, as well as an archive of other published Hi-C experiments. Click Cell 2014→GM12878→in situ MboI→combined (4.9B) to open our largest map: the combined primary and replicate GM12878 library.
+3. Once you've successfully launched Juicebox, click File→Open to load a new Hi-C map. <img src="https://github.com/theaidenlab/juicebox/wiki/images/menu.png" alt="Menu" align=right>
+All of the Hi-C maps from our recent papers are available, as well as an archive of other published Hi-C experiments. Click Cell 2014→GM12878→in situ MboI→combined (4.9B) to open our largest map: the combined primary and replicate GM12878 library.
 4. Click on chromosome 17. This can be done either by selecting 17 x 17 below the Chromosome section on the toolbar and hitting the refresh button, or by clicking on chromosome 17 itself. Using the selector below Normalization, change the normalization to Balanced. Slide the resolution slider to 5 KB.
 5. Use your mouse to pan until your range is roughly 64,500 kb to 69,000 kb. Alternatively, in the Go panel, type 17:64500000-69000000 in both boxes and hit the refresh button. 
 6. Now click Annotations in the menu bar and go to Load Basic Annotations. Select the Dataset Specific 2-D Features for this map. 
