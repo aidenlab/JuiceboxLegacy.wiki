@@ -6,7 +6,7 @@
 * Citing Juicebox
 * [FAQ](https://github.com/theaidenlab/juicebox/wiki/FAQ)
 
-# Juicebox Command Line Tools
+# Juicebox Tools
 * [Download](http://www.aidenlab.org/commandlinetools/)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-tools-quick-start)
 * Creating .hic files with pre
