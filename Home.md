@@ -40,7 +40,7 @@ Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 9. You can line up what you see in the heat map with the tracks. Right click on the heat map and select Enable straight edge. Then move around on the map to see the features lined up with the tracks. 
 
    <img src="https://github.com/theaidenlab/juicebox/wiki/images/straight_edge.png" alt="Straight edge">
-10. There are many more functions to explore in Juicebox -- enjoy!  Or try [our tutorial](tutorial) next.
+10. There are many more functions to explore in Juicebox -- enjoy!  Or try [our tutorial](Juicebox-tutorial) next.
 
 # Juicebox Tools Quick Start
 The command line tools are very powerful; they include the Arrowhead, HiCCUPS, and APA algorithms, as well as utilities for manipulating .hic files. This quick start guide shows you how to create a .hic file from your own data using the command line tools and how to extract a contact map. Check out the links to the right for more information.
