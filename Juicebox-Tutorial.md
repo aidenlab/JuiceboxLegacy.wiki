@@ -87,9 +87,9 @@ Some of the annotations in Juicebox are marked on the main map. An example is av
 In order to create your own 2D annotation files, simply follow the following file format:
 
 ```
-chr1   x1         x2         chr2   y1         y2         color     comment<br>
-chrX   85000000   89000000   chrX   85000000   89000000   0,255,0   My green region<br>
-chrX   90000000   99100000   chrX   90000000   99100000   0,0,255   My blue region<br>
+chr1   x1         x2         chr2   y1         y2         color     comment
+chrX   85000000   89000000   chrX   85000000   89000000   0,255,0   My green region
+chrX   90000000   99100000   chrX   90000000   99100000   0,0,255   My blue region
 ```
 
 Saving the example as a text file and loading to Juicebox will show the following result:
@@ -97,7 +97,8 @@ Saving the example as a text file and loading to Juicebox will show the followin
 <img width=224 height=216 class="centered" src="images/navigation/image018.png" alt=""/>
 
 Note:
-																1. Make sure your chromosome names are the same as the ones that appear in the Hi-C map.
+
+1. Make sure your chromosome names are the same as the ones that appear in the Hi-C map.
 
 2. Keep the header line.
 
@@ -239,9 +240,7 @@ Use the straight edge to highlight current mouse positions on the map and annota
 																			Use the mouse to select the text in the information pane, and copy the data to the clipboard.
 																			<img width=218 height=205 class="centered" src="images/navigation/image038.png" alt=""/>
 																		
-																	<strong>Change Data Views</strong><br>
-																	<ul>
-																		<li>
+																	###Change Data Views###
 																			<b>O/E, Pearson, Expected</b><br>
 																			From the menu bar, select the <i>Show</i> scroll down menu. Besides the default <i>Expected</i> view,
 																			you can also display additional options.
@@ -253,9 +252,7 @@ Use the straight edge to highlight current mouse positions on the map and annota
 																			the expected reference map.
 																			<br>
 																			The <i>Pearson</i> view shows patterns of correlation between loci.
-																		</li>
-																		<li>
-																			<b>Color slider</b><br>
+																		<b>Color slider</b><br>
 																			Use the left and right handles of the color slider to set the minimum and maximum values for the map
 																			color range respectively. Use the <code>+</code>/<code>-</code> buttons to increase or
 																			decrease the overall slider range.
@@ -267,20 +264,10 @@ Use the straight edge to highlight current mouse positions on the map and annota
 																			<br>
 																			Setting the values will adjust the color saturation of the heat map with in-between color values
 																			linearly interpolated. As an example, this would recalibrate the color range values:
-																			<div class="row">
-																				<center>
-																					<div class="col-sm-6">
-																						before<br>
+																			before
 																						<img width="100%" class=centered src="images/navigation/image044.png" alt=""/>
-																					</div>
-																					<div class="col-sm-6">
-																						after<br>
+																			after
 																						<img width="100%" class=centered src="images/navigation/image046.png" alt=""/>
-																					</div>
-																				</center>
-																			</div>
-																		</li>
-																		<li>
 																			<b>Normalizations</b><br>
 																			The normalization tool gives you the option to choose between different balancing algorithms used
 																			to to remove known biases from the Hi-C matrix. Depending on the map viewed, different balancing
@@ -290,37 +277,32 @@ Use the straight edge to highlight current mouse positions on the map and annota
 																			<br>
 																			For more information, read the supplemental materials of the
 																			<a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">2014 Cell paper</a>.
-																		</li>
-																	</ul>
-																</li>
-															</ul>
-													
+											
 ## Bookmarks ##
-													
-															<b>Loading Location</b><br>
-															You can use the Bookmarks menu to save and restore location and resolution data. Select <i>Bookmarks</i>
-															and choose <i>Save current location</i>. A pop up window will appear and ask for a name to associate
-															with the position. Enter a description for the new bookmark. Choosing <i>Restore saved location</i>
-															will then navigate immediately to the location and resolution in the current map. The location can
-															also be opened in another map. Saved location are kept in registry and can be used after restarting Juicebox.
-															<br>
-															<img width=275 height=119 class="centered" src="images/navigation/image032.png" alt=""/>
-														</p>
-														<p style="padding-bottom:25px;">
-															<b>Save State</b><br>
-															Under the Bookmarks menu, there is an option to Save current state which allows you to save your current workspace, or state, in Juicebox. A <em>state</em> includes the loaded HiC map, matrix type, location, normalization, loaded tracks, etc.<br>
-															<img width=275 height=119 class="centered" src="images/state/1.png" alt="Pic of bookmark menu/save current state option"/><br><br>
-															You have the option to reload these states by going to the Restore previous states option under the Bookmarks tab, which will be filled with a list of your saved states.
-															<br><br>
-															<img width=275 height=119 class="centered" src="images/state/2.png" alt="pic of restore previous states"/>
-															<br>
-															Upon clicking the Save current state option, you will be prompted to select a name for your current state. If a state with that name already exists, you have the option to rename it or to overwrite it.
-															<br>
-															<img width=275 height=119 class="centered" src="images/state/3.png" alt="pic of yes/no pane for overwrite"/>
-															<br>
-															Under the Bookmarks tab, there are options Export Saved States and Import States From File which allow you to share your “saved states” with other Juicebox users.
-															<br>
-															<img width=275 height=119 class="centered" src="images/state/4.png" alt="pic of import/export option"/>
-															<br>When exporting a file, you can choose what to name your file and where to save it. You can share your states with others through E-mail, Dropbox, etc.<br><br>
-															In order to import a file of saved states that someone has shared with you, click on Import States From File. When you go under the Restore previous states menu, it will be filled with a list of the valid states that the person has shared with you. If you import a file of states, but you already have states saved in your Juicebox, they will be exported to a file called <em>OriginalSavedStates.xml</em> <br>
-														
+
+###Loading Location###
+You can use the Bookmarks menu to save and restore location and resolution data. Select *Bookmarks* and choose *Save current location*. A pop up window will appear and ask for a name to associate with the position. Enter a description for the new bookmark. Choosing *Restore saved location* will then navigate immediately to the location and resolution in the current map. The location can also be opened in another map. Saved location are kept in registry and can be used after restarting Juicebox.
+
+<img width=275 height=119 class="centered" src="images/navigation/image032.png" alt=""/>
+
+###Save State###
+
+Under the Bookmarks menu, there is an option to Save current state which allows you to save your current workspace, or state, in Juicebox. A *state* includes the loaded HiC map, matrix type, location, normalization, loaded tracks, etc.
+
+<img width=275 height=119 class="centered" src="images/state/1.png" alt="Pic of bookmark menu/save current state option"/>
+
+You have the option to reload these states by going to the Restore previous states option under the Bookmarks tab, which will be filled with a list of your saved states.
+
+<img width=275 height=119 class="centered" src="images/state/2.png" alt="pic of restore previous states"/>
+
+Upon clicking the Save current state option, you will be prompted to select a name for your current state. If a state with that name already exists, you have the option to rename it or to overwrite it.
+
+<img width=275 height=119 class="centered" src="images/state/3.png" alt="pic of yes/no pane for overwrite"/>
+
+Under the Bookmarks tab, there are options Export Saved States and Import States From File which allow you to share your “saved states” with other Juicebox users.
+
+<img width=275 height=119 class="centered" src="images/state/4.png" alt="pic of import/export option"/>
+
+When exporting a file, you can choose what to name your file and where to save it. You can share your states with others through E-mail, Dropbox, etc.
+
+In order to import a file of saved states that someone has shared with you, click on Import States From File. When you go under the Restore previous states menu, it will be filled with a list of the valid states that the person has shared with you. If you import a file of states, but you already have states saved in your Juicebox, they will be exported to a file called *OriginalSavedStates.xml* 
