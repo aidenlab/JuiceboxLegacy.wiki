@@ -43,7 +43,9 @@ Once you've loaded a map, *Show Dataset Metrics* displays statistics about the m
 <img src="images/guide/intra.png" width="45%"  title="Intra vs Distance tab" /> 
 <img src="images/guide/mapq.png" width="45%"  title="MapQ tab" />
 
-### Export data ###															Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
+### Export data ###
+
+Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
 
 ## Loading Annotations (Annotations menu) ##
 
