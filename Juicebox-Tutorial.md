@@ -23,9 +23,11 @@ From the *File* menu, clicking *Open* or *Open Control* will bring up a list of 
 																The maps will be summed together when loaded.
 
 You can load a local file that lives on your hard drive using the *Local* button, or load from URL using the *URL* button.  
-																Load a control map after opening a map if you wish to see one map divided by another; more on this in the [Exploring the Data] section.  
-																### Filtering by name ###
-																	When choosing to load a HiC file under the Open File menu, you will notice a text box in the bottom right corner of the Open window. This is a case-sensitive search filter that allows you to search for HIC files by name or number. If a file contains the string that you search, a file path will be opened and the matching text will be highlighted in red. You are also able to search for multiple files by separating your searches with commas. If there is a match for the other files that you search for, the text will be highlighted in other colors.
+																Load a control map after opening a map if you wish to see one map divided by another; more on this in the (#Exploring_the_Data)[Exploring the Data] section.
+
+### Filtering by name ###
+
+When choosing to load a HiC file under the Open File menu, you will notice a text box in the bottom right corner of the Open window. This is a case-sensitive search filter that allows you to search for HIC files by name or number. If a file contains the string that you search, a file path will be opened and the matching text will be highlighted in red. You are also able to search for multiple files by separating your searches with commas. If there is a match for the other files that you search for, the text will be highlighted in other colors.
 																	<img width=275 height=119 class="centered" src="images/guide/multisearch.png" alt="pic of search/multi search"/>
 
 ### Recent maps ###																														The *Open Recent* menu will be populated with the maps you've opened most recently.
