@@ -44,7 +44,7 @@ Once you've loaded a map, *Show Dataset Metrics* displays statistics about the m
 <img src="images/guide/mapq.png" width="45%"  title="MapQ tab" />
 
 ### Export data ###															Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
-													
+
 ## Loading Annotations (Annotations menu) ##
 
 ### Load basic annotations ###
@@ -62,295 +62,180 @@ In order to remove the annotation, right click on the track, and select "Remove 
 
 Additional annotations include:
 <center>
-																<br>
-																		Gene reference:<br>
-																				<img width=434 height=55 src="images/navigation/image006.png" alt=""/>
+<br>Gene reference:<br>
+<img width=434 height=55 src="images/navigation/image006.png" alt=""/>
+<br>Coverage annotation:<br>																<img width=434 height=70 src="images/navigation/image008.png" alt=""/>											<br>GM12878 CTCF orientation annotation:<br>
+<img width=434 height=135 src="images/navigation/image010.png" alt=""/>
+<br>Eigenvector:<br>
+<img width=434 height=87 src="images/navigation/image012.png" alt=""/>
 
-																				<br>
-																				Coverage annotation:<br>
-																				<img width=434 height=70 src="images/navigation/image008.png" alt=""/>
-																			
-																				<br>
-																				GM12878 CTCF orientation annotation:<br>
-																				<img width=434 height=135 src="images/navigation/image010.png" alt=""/>
-																<br>
-																				Eigenvector:<br>
-																				<img width=434 height=87 src="images/navigation/image012.png" alt=""/>
-																			
-																	<br>
-	
-																	###Loading 1D Tracks###
-																	<br>
-																	You can also load you your own bed or wig track files.
-																	From the <i>Annotations</i> menu, click <i>Load Basic Annotations...</i>
-																	<img width=411 height=357 class="centered" src="images/navigation/image014.png" alt=""/>
-																	<br>
-																	Click <i>Add 1D...</i>. A file explorer window will open.
-																	Select your track file. The new track file name will appear in <i>Available Features</i> menu.
-																	Click "OK" to show your track.<br>
-																	In case of an unsupported file format, the following error will be displayed:
-																	<br>
-																	<img width=434 height=125 class="centered" src="images/navigation/image016.png" alt=""/>
-																	<br>
+###Loading 1D Tracks###
+You can also load you your own bed or wig track files. From the *Annotations* menu, click *Load Basic Annotations...*
+<img width=411 height=357 class="centered" src="images/navigation/image014.png" alt=""/>
+Click *Add 1D...*. A file explorer window will open.  Select your track file. The new track file name will appear in *Available Features* menu.
+Click "OK" to show your track.
 
-																	<strong>Adding 2D annotations</strong><br>
-																	Some of the annotations in Juicebox are marked on the main map.
-																	An example is available in the <i>GM2878 in situ MBOI primary + replicate</i> map. After opening this map, a "Data-set specific 2D features" annotations are available in the annotations menu. Use the <code>F2</code> key to toggle the visibility of 2D annotations.
-																	<br>
-																	In order to create your own 2D annotation files, simply follow the following file format:
-																	<br>
-																	<br>
-																	chr1   x1         x2         chr2   y1         y2         color     comment<br>
+In case of an unsupported file format, the following error will be displayed:
+
+<img width=434 height=125 class="centered" src="images/navigation/image016.png" alt=""/>
+
+###Adding 2D annotations###
+
+Some of the annotations in Juicebox are marked on the main map.
+
+An example is available in the <i>GM2878 in situ MBOI primary + replicate</i> map. After opening this map, a "Data-set specific 2D features" annotations are available in the annotations menu. Use the <code>F2</code> key to toggle the visibility of 2D annotations.
+
+In order to create your own 2D annotation files, simply follow the following file format:
+```																	chr1   x1         x2         chr2   y1         y2         color     comment<br>
 																	chrX   85000000   89000000   chrX   85000000   89000000   0,255,0   My green region<br>
 																	chrX   90000000   99100000   chrX   90000000   99100000   0,0,255   My blue region<br>
-																	<br>
-																	Saving the example as a text file and loading to Juicebox will show the following result:
-																	<br>
-																	<img width=224 height=216 class="centered" src="images/navigation/image018.png" alt=""/>
-																	<br>
-																	Note:
-																	<br>
-																	1. Make sure your chromosome names are the same as the ones that appear in the Hi-C map.<br>
-																	2. Keep the header line.<br>
-																	3. The file is tab delimited.<br>
-																</li>
-																<li>
-																	<strong>Custom Annotations</strong><br>
-																	<br>
-																	You can also create custom data-specific 2D annotations to visualize peaks and domains.
-																	In order to create a custom annotation, open a Juicebox map (<i>GM2878 in situ MBOI primary + replicate</i>, for example) and hold the shift key over a region of the map.
-																	A moving cross-hairs will appear as you move the mouse.
-																	<br>
-																	<img width=428 height=300 class="centered" src="images/navigation/crosshairs.png" alt="">
-																	<br>
-																	In order to create a custom 2D annotation for a particular region of interest, hover the mouse over a region of the map that is enriched higher compared to the surrounding area.
-																	By clicking on this region, a small box will appear on both sides of the diagonal line indicating the successful annotation.
-																	<br>
-																	<img width=428 height=300 class="centered" src="images/navigation/pointannotation.png" alt="">
-																	<br>
-																	To create a custom annotation for a broader region, hold the shift key and use the mouse to again create the moving cross hairs. Click and drag the mouse to highlight a square around the area that is to be annotated. A green rectangle will appear and border the region of interest.
-																	If you annotate close to the diagonal, the annotation will auto-capture the region as a square.
-																	<br>
-																	<img width=428 height=300 class="centered" src="images/navigation/rectangle.png" alt="">
-																	<img width=428 height=300 class="centered" src="images/navigation/square.png" alt="">
-																</li>
-																<li>
+```
 
-																	<strong>Load ENCODE tracks</strong><br>
-																	<br>
-																	You can also use Juicebox to display ENCODE tracks.
-																	From the <i>annotations</i> menu, click <i>Load Basic Annotations...</i>
-																	<img width=218 height=93 class="centered" src="images/navigation/image020.png" alt="">
-																	<br>
-																	Click <i>Load ENCODE Tracks</i>. The <i>Encode Production Data</i> screen will appear:
-																	<img width=434 height=387 class="centered" src="images/navigation/image022.png" alt="">
-																	<br>
-																	You can use free text to search through any of the track fields, or scroll through the tracks list.
-																	Check the required ENCODE track(s) and click "Load" to load the data.
-																	A track will be added to top and left of the main map.
-																	<img width=435 height=67 class="centered" src="images/navigation/image024.png" alt=""/>
-																	<br>
-																</li>
-																<li>
-																	<strong>Configure tracks</strong><br>
-																	With some tracks, you can change basic appearance.
-																	Right click on a track and select <i>Configure track...</i>.
-																	<img width=209 height=81 class="centered" src="images/navigation/image026.png" alt=""/>
-																	<br>
-																	A new screen will appear, where you can change track Name, Min/Max values Scale, and
-																	colors for positive and negative values.
-																	<img width=245 height=222 class="centered" src="images/navigation/image028.png" alt=""/>
-																</li>
-															</ul>
+Saving the example as a text file and loading to Juicebox will show the following result:
 
-## Custom Annotations ##
-													
-															<ul>
-																<li>
-																	<strong>Creating Hand Annotations</strong><br>
-																	You can also create custom data-specific 2D annotations to visualize peaks and domains. In order to create a custom annotation, open a Juicebox map (GM2878 in situ MBOI primary + replicate, for example) and hold the shift key over a region of the map. A moving cross-hairs will appear as you move the mouse.<br><br>
-																	In order to create a custom 2D annotation for a particular region of interest, hover the mouse over a region of the map that is enriched higher compared to the surrounding area. Hold the shift key and use the mouse to again create the moving cross hairs. Click and drag the mouse to highlight a square around the area that is to be annotated. A green rectangle will appear and border the region of interest. If you annotate close to the diagonal, the annotation will snap the corners of the annotation onto the diagonal.
-																</li>
-																<li>
-																	<strong>Editing Annotations</strong>
-																	<br>
-																	Annotations can be edited within Juicebox. Users can adjust an annotation's position, delete it, change its color, or add a text attribute to document any interesting features. Hand annotations can be edited directly, following the directions below. Loaded 2D annotations can also be edited by copying them to hand annotations. To do this, load a basic 2D annotation, then go to Annotations > 2D Annotations > Copy to Hand Annotations. The loaded annotation can now be edited as a hand annotation.
-																	<br>
-																</li>
-																<li>
-																	<strong>Adjusting Size</strong><br>
+<img width=224 height=216 class="centered" src="images/navigation/image018.png" alt=""/>
 
-																	<br>
-																	<br>
-																	To adjust the size of the annotation, hover over the upper lefthand or lower righthand corner, inside of the annotation.
-																	<br>
-																	<br>
-																	<img width=428 height=300 class="centered" src="images/custom/1.png" alt="">
-																	<br>
-																	<br>
-																	Click and drag the corner to the desired size. Release the mouse to create the change.
-																	<br>
-																	<br>
-																	<img width=428 height=300 class="centered" src="images/custom/2.png" alt="">
-																	<br>
-																	<br>
-																</li>
-																<li>
-																	<strong>Adding/Changing Attributes</strong><br>
+Note:
+																1. Make sure your chromosome names are the same as the ones that appear in the Hi-C map.
+2. Keep the header line.
+3. The file is tab delimited.
 
-																	<br>
-																	<br>
-																	Attributes can be added to annotations to mark interesting features. For example, an attribute name could be "Feature Quality", and its value could be "Poor,""High," etc. To add an attribute, right click an annotation and go to Configure Feature > Change Attributes. An attribute can be added by entering a name, or descriptive category, and value. The attribute will be displayed as a part of the hover text on the righthand bar of the main window.
-																	<br>
-																	<br>
-																	<img width=428 height=300 class="centered" src="images/custom/3.png" alt="">
-																	<br>
-																	<br>
-																	To edit an attribute, right click an annotation, go to Configure Feature &lt; Change Attributes. The value of the attribute can now be changed, as shown below.
-																	<br>
-																	<br>
-																	<img width=428 height=300 class="centered" src="images/custom/4.png" alt="">
-																	<br>
-																	<br>
+###Custom Annotations###
 
-																</li>
-																<li>
-																	<strong>Changing Color </strong><br>
+You can also create custom data-specific 2D annotations to visualize peaks and domains. In order to create a custom annotation, open a Juicebox map (*GM2878 in situ MBOI primary + replicate*, for example) and hold the shift key over a region of the map. A moving cross-hairs will appear as you move the mouse.
 
-																	<br>
-																	<br>
-																	The color of an annotation can be changed by right clicking an annotation and going to Configure Feature > Change Color.
-																	<br>
-																	<br>
+<img width=428 height=300 class="centered" src="images/navigation/crosshairs.png" alt="">
 
-																</li>
-																<li>
-																	<strong>Deleting</strong><br>
+In order to create a custom 2D annotation for a particular region of interest, hover the mouse over a region of the map that is enriched higher compared to the surrounding area. By clicking on this region, a small box will appear on both sides of the diagonal line indicating the successful annotation.	
+<img width=428 height=300 class="centered" src="images/navigation/pointannotation.png" alt="">
 
-																	<br>
-																	<br>
-																	Individual annotations can be deleted by right clicking an annotation and going to Configure Feature > Delete. The last added annotation can also be removed by going to Annotations > Hand Annotations > Undo Annotation, or by pressing "Z," the shortcut key.
-																	<br>
-																	<br>
+To create a custom annotation for a broader region, hold the shift key and use the mouse to again create the moving cross hairs. Click and drag the mouse to highlight a square around the area that is to be annotated. A green rectangle will appear and border the region of interest.  If you annotate close to the diagonal, the annotation will auto-capture the region as a square.
 
-																</li>
-																<li>
-																	<strong>Exporting Hand Annotations</strong><br>
+<img width=428 height=300 class="centered" src="images/navigation/rectangle.png" alt="">
+<img width=428 height=300 class="centered" src="images/navigation/square.png" alt="">
 
-																	<br>
-																	<br>
-																	A set of hand annotations can be exported by going to Annotations > Hand Annotations > Export... <br><br>Exported annotations can be loaded as a basic 2D annotation, by selecting the file by going to Annotations > Load Basic Annotations... > Add 2D...
-																	<br>
-																</li>
-															</ul>
-								
+### Load ENCODE tracks###
+
+You can also use Juicebox to display ENCODE tracks. From the *Annotations* menu, click *Load Basic Annotations...*
+
+<img width=218 height=93 class="centered" src="images/navigation/image020.png" alt="">
+
+Click *Load ENCODE Tracks*. The *Encode Production Data* screen will appear:
+<img width=434 height=387 class="centered" src="images/navigation/image022.png" alt="">
+
+You can use free text to search through any of the track fields, or scroll through the tracks list. Check the required ENCODE track(s) and click "Load" to load the data. A track will be added to top and left of the main map.
+
+<img width=435 height=67 class="centered" src="images/navigation/image024.png" alt=""/>							
+
+###Configure tracks###
+
+With some tracks, you can change basic appearance. Right click on a track and select *Configure track...*.
+<img width=209 height=81 class="centered" src="images/navigation/image026.png" alt=""/>	
+
+A new screen will appear, where you can change track Name, Min/Max values Scale, and colors for positive and negative values.
+
+<img width=245 height=222 class="centered" src="images/navigation/image028.png" alt=""/>
+
+##Editing Annotations##
+
+Annotations can be edited within Juicebox. Users can adjust an annotation's position, delete it, change its color, or add a text attribute to document any interesting features. Hand annotations can be edited directly, following the directions below. Loaded 2D annotations can also be edited by copying them to hand annotations. To do this, load a basic 2D annotation, then go to Annotations -> 2D Annotations -> Copy to Hand Annotations. The loaded annotation can now be edited as a hand annotation.
+
+###Adjusting Size###
+
+To adjust the size of the annotation, hover over the upper lefthand or lower righthand corner, inside of the annotation.
+
+<img width=428 height=300 class="centered" src="images/custom/1.png" alt="">
+
+Click and drag the corner to the desired size. Release the mouse to create the change.								<img width=428 height=300 class="centered" src="images/custom/2.png" alt="">
+
+###Adding/Changing Attributes###
+Attributes can be added to annotations to mark interesting features. For example, an attribute name could be "Feature Quality", and its value could be "Poor,""High," etc. To add an attribute, right click an annotation and go to Configure Feature > Change Attributes. An attribute can be added by entering a name, or descriptive category, and value. The attribute will be displayed as a part of the hover text on the righthand bar of the main window.
+
+<img width=428 height=300 class="centered" src="images/custom/3.png" alt="">
+
+To edit an attribute, right click an annotation, go to Configure Feature &lt; Change Attributes. The value of the attribute can now be changed, as shown below.
+
+<img width=428 height=300 class="centered" src="images/custom/4.png" alt="">
+
+###Changing Color ###
+
+The color of an annotation can be changed by right clicking an annotation and going to Configure Feature > Change Color.
+
+###Deleting###	
+Individual annotations can be deleted by right clicking an annotation and going to Configure Feature > Delete. The last added annotation can also be removed by going to Annotations > Hand Annotations > Undo Annotation, or by pressing "Z," the shortcut key.
+
+###Exporting Hand Annotations###
+
+A set of hand annotations can be exported by going to Annotations > Hand Annotations > Export... 
+
+Exported annotations can be loaded as a basic 2D annotation, by selecting the file by going to Annotations > Load Basic Annotations... > Add 2D...
+
 ## Exploring the Data ##
-														
-															<ul>
-																<li>
-																	<strong>Navigating the map</strong><br>
-																	<ul>
-																		<li>
-																			<b>Chromosome drop down menu</b><br>
-																			In order to show different location on the map, use the chromosome selector on the top right
-																			size of the menu bar.
-																			<img width=218 height=176 class="centered" src="images/navigation/image030.png" alt=""/>
-																			<br>
-																			Select both chromosomes for x and y axis, and click on the purple refresh arrows to load.
-																		</li>
-																		<li>
-																			<b>Mini-Map</b><br>
-																			You can also navigate the map by clicking on the birds-view map on the right side of the screen.
-																		</li>
-																		<li>
-																			<b>Choose Zoom Area</b><br>
-																			You can use <code>alt</code> key + <code>click</code> and drag on the main map to draw a rectangle.
-																			Release the mouse to complete your selection. The map will zoom into the selected area.
-																		</li>
-																		<li>
-																			<b>Resolution slider</b><br>
-																			Use the resolution selector to choose zoom level. Alternatively, double-click on any area
-																			in the main map to zoom in.
-																		</li>
-																		<li>
-																			<b>Goto Box</b><br>
-																			Use the <i>Goto Box</i> in the upper left corner, and choose a position for the X and Y axis.
-																			The Format is<br>
-																			<center>
-																				chr:x1-x2:[BP Resolution]<br>
-																				chr1:39500001-39750000:250000
-																			</center>
-																			<br>
-																			The Resolution is optional. You can also right-click in the heat map and select copy position
-																			to clipboard. This will save the current position in the <i>Goto Box</i>. You can also search for a human
-																			or mouse gene using its official symbol (e.g. <strong>HOXC9</strong>).
 
-																		</li>
-																		<li>
-																			<b>Superzoom</b><br>
-																			You can enlarge a region while locking the resolution by using the lock button in the resolution menu.
-																			Do this by pressing the lock button, and then selecting a region using the <code>alt</code> key while dragging
-																			the mouse. The map will zoom in on the selected region, but will not change the resolution.
-																		</li>
-																	</ul>
-																	<br>
-																</li>
-																<li>
-																	<strong>Compare maps and annotations</strong><br>
-																	<ul>
-																		<li>
-																			<b>Control Map</b>
-																			After opening a Hi-C map, load a second Hi-C map as a control to compare features in the two maps.
-																			From the <i>File</i> menu, click <i>Open control...</i> and select a second map from the list.
-																			The title of Juicebox will now show both the names of map and the control loaded.
-																			<br>
-																			Using the <i>Show</i> menu, select <i>Observed</i> to show the main map.
-																			<br>
-																			Using the <i>Show</i> menu, select <i>Control</i> to show the control map.
-																			<br>
-																			Using the <i>Show</i> menu, select <i>Observed/Control</i> to show differences between the maps.
-																			<br>
-																			You can also use the <code>F1</code> key to switch between the observed main map and the control map.
-																		</li>
-																		<li>
-																			<b>Multiple Maps</b><br>
-																			You can open multiple Juicebox windows simultaneously to compare regions. Juicebox also supports location and
-																			resolution syncronization between the open windows.
-																			<ul>
-																				<li>
-																					<b>Continuous Sync</b><br>
-																					Open a second session of Juicebox, and open a map. Arrange the maps side by side and choose a position
-																					on one of the maps. Right click the main map, and select <i>Continuous Sync</i>. The two Juicebox sessions
-																					will show the same position. The second map will track the location in the first map until the
-																					<i>Continuous Sync</i> option is toggled off.
-																				</li>
-																				<li>
-																					<b>Single Sync</b><br>
-																					If you are only interested in a single synchronization between the two maps, right-click the map and
-																					select <i>Single Sync</i>. This will cause the second Juicebox session to reposition to the location
-																					of the first, but will not continuosly sync with the first session.
-																				</li>
-																			</ul>
-																		</li>
-																		<li>
-																			<b>Straight edge</b><br>
-																			Use the straight edge to highlight current mouse positions on the map and annotations. Right click
+### Navigating the map ###															<b>Chromosome drop down menu</b>
+
+In order to show different location on the map, use the chromosome selector on the top right size of the menu bar.
+
+<img width=218 height=176 class="centered" src="images/navigation/image030.png" alt=""/>
+
+Select both chromosomes for x and y axis, and click on the purple refresh arrows to load.
+																			<b>Mini-Map</b>																You can also navigate the map by clicking on the birds-view map on the right side of the screen.
+
+<b>Choose Zoom Area</b><br>
+
+You can use <code>alt</code> key + <code>click</code> and drag on the main map to draw a rectangle. Release the mouse to complete your selection. The map will zoom into the selected area.
+
+<b>Resolution slider</b>
+
+Use the resolution selector to choose zoom level. Alternatively, double-click on any area in the main map to zoom in.
+
+<b>Goto Box</b>
+
+Use the *Goto Box* in the upper left corner, and choose a position for the X and Y axis. The format is:
+																			<center>
+chr:x1-x2:[BP Resolution]<br>
+chr1:39500001-39750000:250000
+</center>
+
+The Resolution is optional. You can also right-click in the heat map and select copy position
+to clipboard. This will save the current position in the *Goto Box*. You can also search for a human or mouse gene using its official symbol (e.g. **HOXC9**).
+
+<b>Superzoom</b>
+
+You can enlarge a region while locking the resolution by using the lock button in the resolution menu. Do this by pressing the lock button, and then selecting a region using the <code>alt</code> key while dragging the mouse. The map will zoom in on the selected region, but will not change the resolution.
+
+###Compare maps and annotations###
+
+**Control Map**
+
+After opening a Hi-C map, load a second Hi-C map as a control to compare features in the two maps. From the *File* menu, click *Open control...* and select a second map from the list. The title of Juicebox will now show both the names of map and the control loaded. Using the *Show* combo box, select *Observed* to show the main map. Using the *Show* combo box, select *Control* to show the control map. Pressing `F1` (or `fn F1`) will switch between Observed and Control mode.
+
+Using the *Show* combo box, select *Observed/Control* to show differences between the maps.
+
+###Multiple Maps###
+
+You can open multiple Juicebox windows simultaneously to compare regions. Juicebox also supports location and resolution syncronization between the open windows.
+**Continuous Sync**
+
+Open a second session of Juicebox, and open a map. Arrange the maps side by side and choose a position on one of the maps. Right click the main map, and select *Continuous Sync*. The two Juicebox sessions will show the same position. The second map will track the location in the first map until the *Continuous Sync* option is toggled off.
+
+**Single Sync**
+
+If you are only interested in a single synchronization between the two maps, right-click the map and select *Single Sync*. This will cause the second Juicebox session to reposition to the location of the first, but will not continuously sync with the first session.
+
+### Other functions ###
+**Straight edge**
+Use the straight edge to highlight current mouse positions on the map and annotations. Right click
 																			on the main map, and select <i>Straight Edge</i> to toggle the feature on and off.
 																			<img width=227 height=270 class="centered" src="images/navigation/image034.png" alt=""/>
-																		</li>
-																		<li>
-																			<b>Freeze hover text, copy</b>
+																	<b>Freeze hover text, copy</b>
 																			While the mouse hovers over the heat map, information about the position and map features appears
 																			in the information pane on the right side. In order to freeze that pane and copy the information,
 																			right click and toggle the <i>Freeze Hover Text</i> option.
 																			<img width=266 height=165 class="centered" src="images/navigation/image036.png" alt=""/>
 																			Use the mouse to select the text in the information pane, and copy the data to the clipboard.
 																			<img width=218 height=205 class="centered" src="images/navigation/image038.png" alt=""/>
-																		</li>
-																	</ul>
-																	<br>
-																</li>
-																<li>
+																		
 																	<strong>Change Data Views</strong><br>
 																	<ul>
 																		<li>
