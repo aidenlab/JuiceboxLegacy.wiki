@@ -82,7 +82,7 @@ Click *Add 1D...*. A file explorer window will open.  Select your track file. Th
 
 ###Adding 2D annotations###
 
-Some of the annotations in Juicebox are marked on the main map. An example is available in the <i>GM2878 in situ MBOI primary + replicate</i> map. After opening this map, a "Data-set specific 2D features" annotations are available in the annotations menu. Use the `F2` key to toggle the visibility of 2D annotations.
+Some of the annotations in Juicebox are marked on the main map. An example is available in the *GM2878 in situ MBOI primary + replicate* map. After opening this map, a "Data-set specific 2D features" annotations are available in the annotations menu. Use the `F2` key to toggle the visibility of 2D annotations.
 
 In order to create your own 2D annotation files, simply follow the following file format:
 
@@ -111,6 +111,7 @@ You can also create custom data-specific 2D annotations to visualize peaks and d
 <img width=428 height=300 class="centered" src="images/navigation/crosshairs.png" alt="">
 
 In order to create a custom 2D annotation for a particular region of interest, hover the mouse over a region of the map that is enriched higher compared to the surrounding area. By clicking on this region, a small box will appear on both sides of the diagonal line indicating the successful annotation.	
+
 <img width=428 height=300 class="centered" src="images/navigation/pointannotation.png" alt="">
 
 To create a custom annotation for a broader region, hold the shift key and use the mouse to again create the moving cross hairs. Click and drag the mouse to highlight a square around the area that is to be annotated. A green rectangle will appear and border the region of interest.  If you annotate close to the diagonal, the annotation will auto-capture the region as a square.
@@ -125,6 +126,7 @@ You can also use Juicebox to display ENCODE tracks. From the *Annotations* menu,
 <img width=218 height=93 class="centered" src="images/navigation/image020.png" alt="">
 
 Click *Load ENCODE Tracks*. The *Encode Production Data* screen will appear:
+
 <img width=434 height=387 class="centered" src="images/navigation/image022.png" alt="">
 
 You can use free text to search through any of the track fields, or scroll through the tracks list. Check the required ENCODE track(s) and click "Load" to load the data. A track will be added to top and left of the main map.
@@ -134,6 +136,7 @@ You can use free text to search through any of the track fields, or scroll throu
 ###Configure tracks###
 
 With some tracks, you can change basic appearance. Right click on a track and select *Configure track...*.
+
 <img width=209 height=81 class="centered" src="images/navigation/image026.png" alt=""/>	
 
 A new screen will appear, where you can change track Name, Min/Max values Scale, and colors for positive and negative values.
@@ -142,7 +145,7 @@ A new screen will appear, where you can change track Name, Min/Max values Scale,
 
 ##Editing Annotations##
 
-Annotations can be edited within Juicebox. Users can adjust an annotation's position, delete it, change its color, or add a text attribute to document any interesting features. Hand annotations can be edited directly, following the directions below. Loaded 2D annotations can also be edited by copying them to hand annotations. To do this, load a basic 2D annotation, then go to Annotations → 2D Annotations → Copy to Hand Annotations. The loaded annotation can now be edited as a hand annotation.
+Annotations can be edited within Juicebox. Users can adjust an annotation's position, delete it, change its color, or add a text attribute to document any interesting features. Hand annotations can be edited directly, following the directions below. Loaded 2D annotations can also be edited by copying them to hand annotations. To do this, load a basic 2D annotation, then go to *Annotations* → *2D Annotations* → *Copy to Hand Annotations*. The loaded annotation can now be edited as a hand annotation.
 
 ###Adjusting Size###
 
@@ -155,7 +158,7 @@ Click and drag the corner to the desired size. Release the mouse to create the c
 <img width=428 height=300 class="centered" src="images/custom/2.png" alt="">
 
 ###Adding/Changing Attributes###
-Attributes can be added to annotations to mark interesting features. For example, an attribute name could be "Feature Quality", and its value could be "Poor,""High," etc. To add an attribute, right click an annotation and go to Configure Feature > Change Attributes. An attribute can be added by entering a name, or descriptive category, and value. The attribute will be displayed as a part of the hover text on the righthand bar of the main window.
+Attributes can be added to annotations to mark interesting features. For example, an attribute name could be "Feature Quality", and its value could be "Poor,""High," etc. To add an attribute, right click an annotation and go to *Configure Feature* → *Change Attributes*. An attribute can be added by entering a name, or descriptive category, and value. The attribute will be displayed as a part of the hover text on the righthand bar of the main window.
 
 <img width=428 height=300 class="centered" src="images/custom/3.png" alt="">
 
@@ -188,17 +191,19 @@ In order to show different location on the map, use the chromosome selector on t
 <img width=218 height=176 class="centered" src="images/navigation/image030.png" alt=""/>
 
 Select both chromosomes for x and y axis, and click on the purple refresh arrows to load.
-																			<b>Mini-Map</b>																You can also navigate the map by clicking on the birds-view map on the right side of the screen.
+																			**Mini-Map**
 
-<b>Choose Zoom Area</b><br>
+You can also navigate the map by clicking on the birds-view map on the right side of the screen.
+
+**Choose Zoom Area**
 
 You can use <code>alt</code> key + <code>click</code> and drag on the main map to draw a rectangle. Release the mouse to complete your selection. The map will zoom into the selected area.
 
-<b>Resolution slider</b>
+**Resolution slider**
 
 Use the resolution selector to choose zoom level. Alternatively, double-click on any area in the main map to zoom in.
 
-<b>Goto Box</b>
+**Goto Box**
 
 Use the *Goto Box* in the upper left corner, and choose a position for the X and Y axis. The format is:
 																			<center>
