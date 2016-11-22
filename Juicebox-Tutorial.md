@@ -28,7 +28,8 @@ You can load a local file that lives on your hard drive using the *Local* button
 ### Filtering by name ###
 
 When choosing to load a HiC file under the Open File menu, you will notice a text box in the bottom right corner of the Open window. This is a case-sensitive search filter that allows you to search for HIC files by name or number. If a file contains the string that you search, a file path will be opened and the matching text will be highlighted in red. You are also able to search for multiple files by separating your searches with commas. If there is a match for the other files that you search for, the text will be highlighted in other colors.
-																	<img width=275 height=119 class="centered" src="images/guide/multisearch.png" alt="pic of search/multi search"/>
+
+<img width=275 height=119 class="centered" src="images/guide/multisearch.png" alt="pic of search/multi search"/>
 
 ### Recent maps ###																														The *Open Recent* menu will be populated with the maps you've opened most recently.
 
@@ -44,27 +45,24 @@ The next tabs are different graphs with other ways to visualize the statistics. 
 ### Export data ###															Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
 													
 ## Loading Annotations (Annotations menu) ##
+
 ### Load basic annotations ###
+
 Make sure you have a Hi-C map open. From the *Annotations* menu, click *Load Basic Annotations...*
 																	<img width=227 height=96 src="images/navigation/image002.png" class="centered" alt=""/>
-																	<br>
-																	A pop up window titled <i>Available Features</i> will appear.
-																	<br>
-																	<img width=411 height=357 src="images/navigation/image004.png" class="centered" alt=""/>
-																	<br>
-																	Check the required feature(s) and press "OK".
-																	<br>
-																	The new annotation will be downloaded to your Juicebox viewer and displayed above and to
-																	the left of the main map window. Note that some annotations, like the gene track are clickable,
-																	showing more information.
-																	<br>
-																	In order to remove the annotation, right click on the track, and select "Remove track",
-																	or you can also repeat the steps above and uncheck the annotation(s) you want to remove.
-																	Additional annotations include:
-																	<br>
-																	<center>
+
+A pop up window titled *Available Features* will appear.
+
+<img width=411 height=357 src="images/navigation/image004.png" class="centered" alt=""/>
+
+Check the required feature(s) and press "OK". The new annotation will be downloaded to your Juicebox viewer and displayed above and to the left of the main map window. Note that some annotations, like the gene track, are clickable, showing more information.
+
+In order to remove the annotation, right click on the track, and select "Remove track", or you can also repeat the steps above and uncheck the annotation(s) you want to remove.
+
+Additional annotations include:
+<center>
 																<br>
-																				Gene reference:<br>
+																		Gene reference:<br>
 																				<img width=434 height=55 src="images/navigation/image006.png" alt=""/>
 
 																				<br>
