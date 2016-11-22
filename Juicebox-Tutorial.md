@@ -159,26 +159,29 @@ Attributes can be added to annotations to mark interesting features. For example
 
 <img width=428 height=300 class="centered" src="images/custom/3.png" alt="">
 
-To edit an attribute, right click an annotation, go to Configure Feature → Change Attributes. The value of the attribute can now be changed, as shown below.
+To edit an attribute, right click an annotation, go to *Configure Feature* → *Change Attributes*. The value of the attribute can now be changed, as shown below.
 
 <img width=428 height=300 class="centered" src="images/custom/4.png" alt="">
 
 ###Changing Color ###
 
-The color of an annotation can be changed by right clicking an annotation and going to Configure Feature → Change Color.
+The color of an annotation can be changed by right clicking an annotation and going to *Configure Feature* → *Change Color*.
 
-###Deleting###	
-Individual annotations can be deleted by right clicking an annotation and going to Configure Feature → Delete. The last added annotation can also be removed by going to Annotations → Hand Annotations → Undo Annotation, or by pressing "Z", the shortcut key.
+###Deleting###
+
+Individual annotations can be deleted by right clicking an annotation and going to *Configure Feature* → *Delete*. The last added annotation can also be removed by going to *Annotations* → *Hand Annotations* → *Undo Annotation*, or by pressing "Z", the shortcut key.
 
 ###Exporting Hand Annotations###
 
-A set of hand annotations can be exported by going to Annotations → Hand Annotations → Export... 
+A set of hand annotations can be exported by going to *Annotations* → *Hand Annotations* → *Export...* 
 
-Exported annotations can be loaded as a basic 2D annotation, by selecting the file by going to Annotations → Load Basic Annotations... → Add 2D...
+Exported annotations can be loaded as a basic 2D annotation, by selecting the file by going to *Annotations* → *Load Basic Annotations...* → *Add 2D...*
 
 ## Exploring the Data ##
 
-### Navigating the map ###															<b>Chromosome drop down menu</b>
+### Navigating the map ###
+
+**Chromosome drop down menu**
 
 In order to show different location on the map, use the chromosome selector on the top right size of the menu bar.
 
