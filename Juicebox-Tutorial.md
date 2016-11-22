@@ -52,13 +52,13 @@ Export data from the map by selecting *Export Data*.  You can choose what to exp
 ### Load basic annotations ###
 
 Make sure you have a Hi-C map open. From the *Annotations* menu, click *Load Basic Annotations...*
-																	<img width=227 height=96 src="images/navigation/image002.png" class="centered" alt=""/>
 
+<img width=227 height=96 src="images/navigation/image002.png" class="centered" alt=""/>
 A pop up window titled *Available Features* will appear.
 
 <img width=411 height=357 src="images/navigation/image004.png" class="centered" alt=""/>
 
-Check the required feature(s) and press "OK". The new annotation will be downloaded to your Juicebox viewer and displayed above and to the left of the main map window. Note that some annotations, like the gene track, are clickable, showing more information.
+Check the required feature(s) and press "OK". The new annotation will be downloaded to your Juicebox viewer and displayed above and to the left of the main map window. Note that some annotations, like the gene track, are clickable, showing more information.  
 
 In order to remove the annotation, right click on the track, and select "Remove track", or you can also repeat the steps above and uncheck the annotation(s) you want to remove.
 
@@ -88,8 +88,8 @@ In order to create your own 2D annotation files, simply follow the following fil
 
 ```
 chr1   x1         x2         chr2   y1         y2         color     comment<br>
-																	chrX   85000000   89000000   chrX   85000000   89000000   0,255,0   My green region<br>
-																	chrX   90000000   99100000   chrX   90000000   99100000   0,0,255   My blue region<br>
+chrX   85000000   89000000   chrX   85000000   89000000   0,255,0   My green region<br>
+chrX   90000000   99100000   chrX   90000000   99100000   0,0,255   My blue region<br>
 ```
 
 Saving the example as a text file and loading to Juicebox will show the following result:
@@ -98,7 +98,9 @@ Saving the example as a text file and loading to Juicebox will show the followin
 
 Note:
 																1. Make sure your chromosome names are the same as the ones that appear in the Hi-C map.
+
 2. Keep the header line.
+
 3. The file is tab delimited.
 
 ###Custom Annotations###
