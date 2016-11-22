@@ -1,18 +1,23 @@
 # Tutorial #
 
 ## Getting Oriented ##
-
 <img src="images/guide/juicebox1.png" width="100%" title="Juicebox map loaded" />
+
 1. **Main menu**.  From the *File* menu, you can open maps, load control maps, see dataset metrics, and export an image. From the *Annotations* menu, you can load one dimensional and two dimensional features and see them alongside the Hi-C map. From the *Bookmarks* menu, you can save your location to load it again later.														
+
 2. **Toolbar**.  Select chromosomes, switch between Observed, Observed/Expected, Control, and other views, adjust normalization, change the resolution, fine-tune the color range, or go to a specific location in the map.
+
 3. **Heat map**.  This is where the heat maps load.  You can pan by grabbing the map with the mouse and moving; double-clicking zooms in.  You can also zoom in by holding down ALT key and drawing a box around a region of interest.									
+
 4. **Mini Map**.  You can see where you are within a chromosome at any time from the mini map. You can move the transparent square in the mini map to quickly change the main map.													
+
 5. **Information pane**.  When the mouse moves over the heat map, the text in the pane is updated with information about the specific Hi-C pixel.  When features are loaded on the map, detailed information about them appears here.
 
 ## Loading Maps ##
 
 * From the *File* menu, clicking *Open* or *Open Control* will bring up a list of all of the Hi-C maps from our publications, including	<a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a>, as well as extant datasets from other labs (the Hi-C Data Archive).
-																<img src="images/guide/filemenu.png" class="centered"  title="File menu" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>
+
+<img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>																<img src="images/guide/filemenu.png" class="centered"  title="File menu" />
 																Click on the folders to find maps within that cell type.  Double-clicking on the name of a map will load it.  Alternatively, you can either click the button *Open MAPQ &gt; 0*, or select the arrow next to the button and you'll see the option to *Open MAPQ &gt; 30*.
 																You can select multiple maps to load by holding down the Ctrl key or Apple key, or by holding down the Shift key and selecting a series.
 																The maps will be summed together when loaded.
