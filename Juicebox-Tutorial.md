@@ -34,12 +34,10 @@ When choosing to load a HiC file under the Open File menu, you will notice a tex
 
 The *Open Recent* menu will be populated with the maps you've opened most recently.
 
-### Dataset metrics ###	
-
+### Dataset metrics ###
 Once you've loaded a map, *Show Dataset Metrics* displays statistics about the map.  The *About Library* tab contains information about how the experiment was conducted.  The *Statistics* tab contains quality control statistics you can use to judge the quality of the library (see the Supplemental Materials of <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a> for more).
-<img src="images/guide/about.png" width="45%" title="About tab" /> <img src="images/guide/stats.png" width="45%" title="Statistics tab" />
 
-The next tabs are different graphs with other ways to visualize the statistics.  The *Pair Type* graph has each pair type versus how far apart they are.  The *Restriction* tab contains the distance from the closest restriction enzyme site.  The *Intra vs Distance* is a cumulative sum of the reads versus the distance between them.  The *MapQ* tab is a histogram of the reads at different MapQ thresholds. 
+<img src="images/guide/about.png" width="45%" title="About tab" /> <img src="images/guide/stats.png" width="45%" title="Statistics tab" />  The next tabs are different graphs with other ways to visualize the statistics.  The *Pair Type* graph has each pair type versus how far apart they are.  The *Restriction* tab contains the distance from the closest restriction enzyme site.  The *Intra vs Distance* is a cumulative sum of the reads versus the distance between them.  The *MapQ* tab is a histogram of the reads at different MapQ thresholds. 
 
 <img src="images/guide/graph1.png" width="45%" title="Pair type tab" />																<img src="images/guide/restriction.png" width="45%"  title="Restriction tab" /> 
 <img src="images/guide/intra.png" width="45%"  title="Intra vs Distance tab" /> 
