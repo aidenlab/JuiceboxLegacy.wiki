@@ -16,7 +16,8 @@
 ## Loading Maps ##
 
 * From the *File* menu, clicking *Open* or *Open Control* will bring up a list of all of the Hi-C maps from our publications, including	<a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a>, as well as extant datasets from other labs (the Hi-C Data Archive).
-																<img src="images/guide/filemenu.png" class="centered"  title="File menu" /><img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>
+
+<img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>																<img src="images/guide/filemenu.png" class="centered"  title="File menu" />
 																Click on the folders to find maps within that cell type.  Double-clicking on the name of a map will load it.  Alternatively, you can either click the button *Open MAPQ &gt; 0*, or select the arrow next to the button and you'll see the option to *Open MAPQ &gt; 30*.
 																You can select multiple maps to load by holding down the Ctrl key or Apple key, or by holding down the Shift key and selecting a series.
 																The maps will be summed together when loaded.
