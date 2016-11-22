@@ -74,20 +74,16 @@ Additional annotations include:
 ###Loading 1D Tracks###
 You can also load you your own bed or wig track files. From the *Annotations* menu, click *Load Basic Annotations...*
 <img width=411 height=357 class="centered" src="images/navigation/image014.png" alt=""/>
-Click *Add 1D...*. A file explorer window will open.  Select your track file. The new track file name will appear in *Available Features* menu.
-Click "OK" to show your track.
 
-In case of an unsupported file format, the following error will be displayed:
-
+Click *Add 1D...*. A file explorer window will open.  Select your track file. The new track file name will appear in *Available Features* menu. Click "OK" to show your track. In case of an unsupported file format, the following error will be displayed:
 <img width=434 height=125 class="centered" src="images/navigation/image016.png" alt=""/>
 
 ###Adding 2D annotations###
 
-Some of the annotations in Juicebox are marked on the main map.
-
-An example is available in the <i>GM2878 in situ MBOI primary + replicate</i> map. After opening this map, a "Data-set specific 2D features" annotations are available in the annotations menu. Use the <code>F2</code> key to toggle the visibility of 2D annotations.
+Some of the annotations in Juicebox are marked on the main map. An example is available in the <i>GM2878 in situ MBOI primary + replicate</i> map. After opening this map, a "Data-set specific 2D features" annotations are available in the annotations menu. Use the `F2` key to toggle the visibility of 2D annotations.
 
 In order to create your own 2D annotation files, simply follow the following file format:
+
 ```																	chr1   x1         x2         chr2   y1         y2         color     comment<br>
 																	chrX   85000000   89000000   chrX   85000000   89000000   0,255,0   My green region<br>
 																	chrX   90000000   99100000   chrX   90000000   99100000   0,0,255   My blue region<br>
