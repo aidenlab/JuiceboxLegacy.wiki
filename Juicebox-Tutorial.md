@@ -142,7 +142,7 @@ A new screen will appear, where you can change track Name, Min/Max values Scale,
 
 ##Editing Annotations##
 
-Annotations can be edited within Juicebox. Users can adjust an annotation's position, delete it, change its color, or add a text attribute to document any interesting features. Hand annotations can be edited directly, following the directions below. Loaded 2D annotations can also be edited by copying them to hand annotations. To do this, load a basic 2D annotation, then go to Annotations -> 2D Annotations -> Copy to Hand Annotations. The loaded annotation can now be edited as a hand annotation.
+Annotations can be edited within Juicebox. Users can adjust an annotation's position, delete it, change its color, or add a text attribute to document any interesting features. Hand annotations can be edited directly, following the directions below. Loaded 2D annotations can also be edited by copying them to hand annotations. To do this, load a basic 2D annotation, then go to Annotations → 2D Annotations → Copy to Hand Annotations. The loaded annotation can now be edited as a hand annotation.
 
 ###Adjusting Size###
 
@@ -150,29 +150,31 @@ To adjust the size of the annotation, hover over the upper lefthand or lower rig
 
 <img width=428 height=300 class="centered" src="images/custom/1.png" alt="">
 
-Click and drag the corner to the desired size. Release the mouse to create the change.								<img width=428 height=300 class="centered" src="images/custom/2.png" alt="">
+Click and drag the corner to the desired size. Release the mouse to create the change.
+
+<img width=428 height=300 class="centered" src="images/custom/2.png" alt="">
 
 ###Adding/Changing Attributes###
 Attributes can be added to annotations to mark interesting features. For example, an attribute name could be "Feature Quality", and its value could be "Poor,""High," etc. To add an attribute, right click an annotation and go to Configure Feature > Change Attributes. An attribute can be added by entering a name, or descriptive category, and value. The attribute will be displayed as a part of the hover text on the righthand bar of the main window.
 
 <img width=428 height=300 class="centered" src="images/custom/3.png" alt="">
 
-To edit an attribute, right click an annotation, go to Configure Feature &lt; Change Attributes. The value of the attribute can now be changed, as shown below.
+To edit an attribute, right click an annotation, go to Configure Feature → Change Attributes. The value of the attribute can now be changed, as shown below.
 
 <img width=428 height=300 class="centered" src="images/custom/4.png" alt="">
 
 ###Changing Color ###
 
-The color of an annotation can be changed by right clicking an annotation and going to Configure Feature > Change Color.
+The color of an annotation can be changed by right clicking an annotation and going to Configure Feature → Change Color.
 
 ###Deleting###	
-Individual annotations can be deleted by right clicking an annotation and going to Configure Feature > Delete. The last added annotation can also be removed by going to Annotations > Hand Annotations > Undo Annotation, or by pressing "Z," the shortcut key.
+Individual annotations can be deleted by right clicking an annotation and going to Configure Feature → Delete. The last added annotation can also be removed by going to Annotations → Hand Annotations → Undo Annotation, or by pressing "Z", the shortcut key.
 
 ###Exporting Hand Annotations###
 
-A set of hand annotations can be exported by going to Annotations > Hand Annotations > Export... 
+A set of hand annotations can be exported by going to Annotations → Hand Annotations → Export... 
 
-Exported annotations can be loaded as a basic 2D annotation, by selecting the file by going to Annotations > Load Basic Annotations... > Add 2D...
+Exported annotations can be loaded as a basic 2D annotation, by selecting the file by going to Annotations → Load Basic Annotations... → Add 2D...
 
 ## Exploring the Data ##
 
@@ -219,6 +221,7 @@ Using the *Show* combo box, select *Observed/Control* to show differences betwee
 ###Multiple Maps###
 
 You can open multiple Juicebox windows simultaneously to compare regions. Juicebox also supports location and resolution syncronization between the open windows.
+
 **Continuous Sync**
 
 Open a second session of Juicebox, and open a map. Arrange the maps side by side and choose a position on one of the maps. Right click the main map, and select *Continuous Sync*. The two Juicebox sessions will show the same position. The second map will track the location in the first map until the *Continuous Sync* option is toggled off.
@@ -229,57 +232,59 @@ If you are only interested in a single synchronization between the two maps, rig
 
 ### Other functions ###
 **Straight edge**
-Use the straight edge to highlight current mouse positions on the map and annotations. Right click
-																			on the main map, and select <i>Straight Edge</i> to toggle the feature on and off.
-																			<img width=227 height=270 class="centered" src="images/navigation/image034.png" alt=""/>
-																	<b>Freeze hover text, copy</b>
-																			While the mouse hovers over the heat map, information about the position and map features appears
-																			in the information pane on the right side. In order to freeze that pane and copy the information,
-																			right click and toggle the <i>Freeze Hover Text</i> option.
-																			<img width=266 height=165 class="centered" src="images/navigation/image036.png" alt=""/>
-																			Use the mouse to select the text in the information pane, and copy the data to the clipboard.
-																			<img width=218 height=205 class="centered" src="images/navigation/image038.png" alt=""/>
-																		
-																	###Change Data Views###
-																			<b>O/E, Pearson, Expected</b><br>
-																			From the menu bar, select the <i>Show</i> scroll down menu. Besides the default <i>Expected</i> view,
-																			you can also display additional options.
-																			<br>
-																			The <i>Expected</i> view shows the expected reference map - increasing distance between loci
-																			decreases contact frequency.
-																			<br>
-																			The <i>Observed/Expected</i> view shows contacts as a ratio of the observed value map to the
-																			the expected reference map.
-																			<br>
-																			The <i>Pearson</i> view shows patterns of correlation between loci.
-																		<b>Color slider</b><br>
-																			Use the left and right handles of the color slider to set the minimum and maximum values for the map
-																			color range respectively. Use the <code>+</code>/<code>-</code> buttons to increase or
-																			decrease the overall slider range.
-																			<img width=218 height=76 class="centered" src="images/navigation/image040.png" alt=""/>
-																			<br>
-																			You can also click the <i>Color Range</i> label to set the minimum and maximum values using a
-																			dialog box.
-																			<img width=146 height=144 class="centered" src="images/navigation/image042.png" alt="">
-																			<br>
-																			Setting the values will adjust the color saturation of the heat map with in-between color values
-																			linearly interpolated. As an example, this would recalibrate the color range values:
-																			before
-																						<img width="100%" class=centered src="images/navigation/image044.png" alt=""/>
-																			after
-																						<img width="100%" class=centered src="images/navigation/image046.png" alt=""/>
-																			<b>Normalizations</b><br>
-																			The normalization tool gives you the option to choose between different balancing algorithms used
-																			to to remove known biases from the Hi-C matrix. Depending on the map viewed, different balancing
-																			options are presented. We recommend using <i>Balanced</i> - the Knight-Ruiz balancing algorithm.
-																			<br>
-																			<center><img width=182 height=149 src="images/navigation/image048.png" alt=""></center>
-																			<br>
-																			For more information, read the supplemental materials of the
-																			<a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">2014 Cell paper</a>.
-											
-## Bookmarks ##
+Use the straight edge to highlight current mouse positions on the map and annotations. Right click on the main map, and select *Straight Edge* to toggle the feature on and off.
 
+<img width=227 height=270 class="centered" src="images/navigation/image034.png" alt=""/>
+
+**Freeze hover text, copy**
+While the mouse hovers over the heat map, information about the position and map features appears in the information pane on the right side. In order to freeze that pane and copy the information, right click and toggle the *Freeze Hover Text* option.		
+
+<img width=266 height=165 class="centered" src="images/navigation/image036.png" alt=""/>
+
+Use the mouse to select the text in the information pane, and copy the data to the clipboard.
+
+<img width=218 height=205 class="centered" src="images/navigation/image038.png" alt=""/>
+
+###Change Data Views###
+
+**O/E, Pearson, Expected**
+
+From the menu bar, select the *Show* combo box. Besides the default *Observed* view, you can also display additional options. 
+
+The *Expected* view shows the expected reference map - increasing distance between loci decreases contact frequency.
+
+The *Observed/Expected* view shows contacts as a ratio of the observed value map to the expected reference map.
+
+The *Pearson* view shows patterns of correlation between loci.
+																		**Color slider**
+
+Use the left and right handles of the color slider to set the minimum and maximum values for the map color range respectively. Use the <code>+</code>/<code>-</code> buttons to increase or decrease the overall slider range.
+
+<img width=218 height=76 class="centered" src="images/navigation/image040.png" alt=""/>
+
+You can also click the <i>Color Range</i> label to set the minimum and maximum values using a dialog box.
+
+<img width=146 height=144 class="centered" src="images/navigation/image042.png" alt="">
+
+Setting the values will adjust the color saturation of the heat map with in-between color values linearly interpolated. As an example, this would recalibrate the color range values:
+
+before:	
+
+<img width="100%" class=centered src="images/navigation/image044.png" alt=""/>
+
+after
+
+<img width="100%" class=centered src="images/navigation/image046.png" alt=""/>
+
+**Normalizations**
+
+The normalization tool gives you the option to choose between different normalization algorithms used to remove biases from the Hi-C matrix. Depending on the map viewed, different normalization options are presented. We recommend using <i>Balanced</i> - the Knight-Ruiz balancing algorithm.
+
+<center><img width=182 height=149 src="images/navigation/image048.png" alt=""></center>
+
+For more information, read the supplemental materials of the <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">2014 Cell paper</a>.
+
+## Bookmarks ##
 ###Loading Location###
 You can use the Bookmarks menu to save and restore location and resolution data. Select *Bookmarks* and choose *Save current location*. A pop up window will appear and ask for a name to associate with the position. Enter a description for the new bookmark. Choosing *Restore saved location* will then navigate immediately to the location and resolution in the current map. The location can also be opened in another map. Saved location are kept in registry and can be used after restarting Juicebox.
 
