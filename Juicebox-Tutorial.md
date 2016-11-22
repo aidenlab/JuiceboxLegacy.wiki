@@ -3,25 +3,22 @@
 ## Getting Oriented ##
 
 <img src="images/guide/juicebox1.png" width="100%" title="Juicebox map loaded" />
-1. **Main menu**.  From the *File* menu, you can open maps, load control maps, see dataset metrics, and export an image. From the <i>Annotations</i> menu, you can load one dimensional and two dimensional features and see them alongside the Hi-C map. From the <i>Bookmarks</i> menu, you can save your location to load it again later.
-															
-2. <b>Toolbar</b>.  Select chromosomes, switch between Observed, Observed/Expected, Control, and other views, adjust normalization, change the resolution, fine-tune the color range, or go to a specific location in the map.
-
-3. <b>Heat map</b>.  This is where the heat maps load.  You can pan by grabbing the map with the mouse and moving; double-clicking zooms in.  You can also zoom in by holding down ALT key and drawing a box around a region of interest.
-															
-4. <b>Mini Map</b>.  You can see where you are within a chromosome at any time from the mini map. You can move the transparent square in the mini map to quickly change the main map.
-															
-5. <b>Information pane</b>.  When the mouse moves over the heat map, the text in the pane is updated with information about the specific Hi-C pixel.  When features are loaded on the map, detailed information about them appears here.
+1. **Main menu**.  From the *File* menu, you can open maps, load control maps, see dataset metrics, and export an image. From the *Annotations* menu, you can load one dimensional and two dimensional features and see them alongside the Hi-C map. From the *Bookmarks* menu, you can save your location to load it again later.														
+2. **Toolbar**.  Select chromosomes, switch between Observed, Observed/Expected, Control, and other views, adjust normalization, change the resolution, fine-tune the color range, or go to a specific location in the map.
+3. **Heat map**.  This is where the heat maps load.  You can pan by grabbing the map with the mouse and moving; double-clicking zooms in.  You can also zoom in by holding down ALT key and drawing a box around a region of interest.									
+4. **Mini Map**.  You can see where you are within a chromosome at any time from the mini map. You can move the transparent square in the mini map to quickly change the main map.													
+5. **Information pane**.  When the mouse moves over the heat map, the text in the pane is updated with information about the specific Hi-C pixel.  When features are loaded on the map, detailed information about them appears here.
 
 ## Loading Maps ##
 
-* From the <i>File</i> menu, clicking <i>Open</i> or <i>Open Control</i> will bring up a list of all of the Hi-C maps from																<a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a>.<br>
+* From the *File* menu, clicking *Open* or *Open Control* will bring up a list of all of the Hi-C maps from our publications, including	<a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a>, as well as extant datasets from other labs (the Hi-C Data Archive).
 																<img src="images/guide/filemenu.png" class="centered"  title="File menu" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>
-																Click on the folders to find maps within that cell type.  Double-clicking on the name of a map will load it.  Alternatively,
-																you can either click the button <i>Open MAPQ &gt; 0</i>, or select the arrow next to the button and you'll see the option to <i>Open MAPQ &gt; 30</i>.
+																Click on the folders to find maps within that cell type.  Double-clicking on the name of a map will load it.  Alternatively, you can either click the button *Open MAPQ &gt; 0*, or select the arrow next to the button and you'll see the option to *Open MAPQ &gt; 30*.
 																You can select multiple maps to load by holding down the Ctrl key or Apple key, or by holding down the Shift key and selecting a series.
-																The maps will be summed together when loaded.</li>
-																<li>Load a control map after opening a map if you wish to see one map divided by another; more on this in the Exploring the Data section.  </li>
+																The maps will be summed together when loaded.
+
+You can load a local file that lives on your hard drive using the *Local* button, or load from URL using the *URL* button.  You can also type the name of the map to jump directly to its location in the menu; for example, typing "HIC030" will reveal its location within the folders so you can then double click without navigating further.
+																* Load a control map after opening a map if you wish to see one map divided by another; more on this in the [Exploring the Data] section.  
 																<li>
 																	When choosing to load a HiC file under the Open File menu, you will notice a text box in the bottom right corner of the Open window. This is a case-sensitive search filter that allows you to search for HIC files by name or number. If a file contains the string that you search, a file path will be opened and the matching text will be highlighted in red. You are also able to search for multiple files by separating your searches with commas. If there is a match for the other files that you search for, the text will be highlighted in other colors.<br>
 																	<img width=275 height=119 class="centered" src="images/guide/multisearch.png" alt="pic of search/multi search"/>
