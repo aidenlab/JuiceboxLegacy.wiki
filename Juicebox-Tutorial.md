@@ -13,40 +13,37 @@
 
 5. **Information pane**.  When the mouse moves over the heat map, the text in the pane is updated with information about the specific Hi-C pixel.  When features are loaded on the map, detailed information about them appears here.
 
-## Loading Maps ##
-
-* From the *File* menu, clicking *Open* or *Open Control* will bring up a list of all of the Hi-C maps from our publications, including	<a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a>, as well as extant datasets from other labs (the Hi-C Data Archive).
+## Loading Maps (the File menu) ##
+### Open ###
+From the *File* menu, clicking *Open* or *Open Control* will bring up a list of all of the Hi-C maps from our publications, including <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a>, as well as extant datasets from other labs (the Hi-C Data Archive).
 
 <img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>																<img src="images/guide/filemenu.png" class="centered"  title="File menu" />
 																Click on the folders to find maps within that cell type.  Double-clicking on the name of a map will load it.  Alternatively, you can either click the button *Open MAPQ &gt; 0*, or select the arrow next to the button and you'll see the option to *Open MAPQ &gt; 30*.
 																You can select multiple maps to load by holding down the Ctrl key or Apple key, or by holding down the Shift key and selecting a series.
 																The maps will be summed together when loaded.
 
-You can load a local file that lives on your hard drive using the *Local* button, or load from URL using the *URL* button.  You can also type the name of the map to jump directly to its location in the menu; for example, typing "HIC030" will reveal its location within the folders so you can then double click without navigating further.
-																* Load a control map after opening a map if you wish to see one map divided by another; more on this in the [Exploring the Data] section.  
-																<li>
-																	When choosing to load a HiC file under the Open File menu, you will notice a text box in the bottom right corner of the Open window. This is a case-sensitive search filter that allows you to search for HIC files by name or number. If a file contains the string that you search, a file path will be opened and the matching text will be highlighted in red. You are also able to search for multiple files by separating your searches with commas. If there is a match for the other files that you search for, the text will be highlighted in other colors.<br>
+You can load a local file that lives on your hard drive using the *Local* button, or load from URL using the *URL* button.  
+																Load a control map after opening a map if you wish to see one map divided by another; more on this in the [Exploring the Data] section.  
+																### Filtering by name ###
+																	When choosing to load a HiC file under the Open File menu, you will notice a text box in the bottom right corner of the Open window. This is a case-sensitive search filter that allows you to search for HIC files by name or number. If a file contains the string that you search, a file path will be opened and the matching text will be highlighted in red. You are also able to search for multiple files by separating your searches with commas. If there is a match for the other files that you search for, the text will be highlighted in other colors.
 																	<img width=275 height=119 class="centered" src="images/guide/multisearch.png" alt="pic of search/multi search"/>
-																</li>
-																<li> The <i>Open Recent</i> menu will be populated with the maps you've opened most recently.</li>
-																<li>Once you've loaded a map, <i>Show Dataset Metrics</i> displays statistics about the map.  The <i>About Library</i> tab contains information about how the experiment was conducted.  The <i>Statistics</i>
-																	tab contains quality control statistics you can use to judge the quality of the library (see our Supplemental Materials for more).<br>
-																	<img src="images/guide/about.png" width="45%" title="About tab" /> <img src="images/guide/stats.png" width="45%" title="Statistics tab" /><br>
-																	The next tabs are different graphs with other ways to visualize the statistics.  The <i>Pair Type</i> graph has each pair type versus how far apart they are.  The <i>Restriction</i> tab contains the distance from the closest restriction enzyme site.  The <i>Intra vs Distance</i> is a cumulative sum of the reads versus the distance between them.  The <i>MapQ</i> tab is a histogram of the reads at different MapQ thresholds. <br>
-																	<img src="images/guide/graph1.png" width="45%" title="Pair type tab" />
-																	<img src="images/guide/restriction.png" width="45%"  title="Restriction tab" /> <img src="images/guide/intra.png" width="45%"  title="Intra vs Distance tab" /> <img src="images/guide/mapq.png" width="45%"  title="MapQ tab" />
-																</li>
-																<li>Export the map as an image by selecting <i>Export Image</i>.  You can choose where to save it and at what size.</li>
-															</ul>
-														
-## Loading Annotations ##
 
-															<ul>
-																<li>
-																	<strong>Load basic annotations</strong><br>
-																	Make sure you have a Hi-C map open.
-																	From the <i>Annotations</i> menu, click <i>Load Basic Annotations...</i>
-																	<br>
+### Recent maps ###																														The *Open Recent* menu will be populated with the maps you've opened most recently.
+
+### Dataset metrics ###																Once you've loaded a map, *Show Dataset Metrics* displays statistics about the map.  The *About Library* tab contains information about how the experiment was conducted.  The *Statistics* tab contains quality control statistics you can use to judge the quality of the library (see the Supplemental Materials of <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a> for more).
+<img src="images/guide/about.png" width="45%" title="About tab" /> <img src="images/guide/stats.png" width="45%" title="Statistics tab" />
+
+The next tabs are different graphs with other ways to visualize the statistics.  The *Pair Type* graph has each pair type versus how far apart they are.  The *Restriction* tab contains the distance from the closest restriction enzyme site.  The *Intra vs Distance* is a cumulative sum of the reads versus the distance between them.  The *MapQ* tab is a histogram of the reads at different MapQ thresholds. 
+
+<img src="images/guide/graph1.png" width="45%" title="Pair type tab" />																<img src="images/guide/restriction.png" width="45%"  title="Restriction tab" /> 
+<img src="images/guide/intra.png" width="45%"  title="Intra vs Distance tab" /> 
+<img src="images/guide/mapq.png" width="45%"  title="MapQ tab" />
+
+### Export data ###															Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
+													
+## Loading Annotations (Annotations menu) ##
+### Load basic annotations ###
+Make sure you have a Hi-C map open. From the *Annotations* menu, click *Load Basic Annotations...*
 																	<img width=227 height=96 src="images/navigation/image002.png" class="centered" alt=""/>
 																	<br>
 																	A pop up window titled <i>Available Features</i> will appear.
@@ -64,35 +61,24 @@ You can load a local file that lives on your hard drive using the *Local* button
 																	Additional annotations include:
 																	<br>
 																	<center>
-																		<div class="row">
-																			<div class="col-md-6">
-																				<br>
+																<br>
 																				Gene reference:<br>
 																				<img width=434 height=55 src="images/navigation/image006.png" alt=""/>
-																			</div>
-																			<div class="col-md-6">
+
 																				<br>
 																				Coverage annotation:<br>
 																				<img width=434 height=70 src="images/navigation/image008.png" alt=""/>
-																			</div>
-																		</div>
-																		<div class="row">
-																			<div class="col-md-6">
+																			
 																				<br>
 																				GM12878 CTCF orientation annotation:<br>
 																				<img width=434 height=135 src="images/navigation/image010.png" alt=""/>
-																			</div>
-																			<div class="col-md-6">
-																				<br>
+																<br>
 																				Eigenvector:<br>
 																				<img width=434 height=87 src="images/navigation/image012.png" alt=""/>
-																			</div>
-																		</div>
-																	</center>
+																			
 																	<br>
-																</li>
-																<li>
-																	<strong>Loading 1D Tracks</strong>
+	
+																	###Loading 1D Tracks###
 																	<br>
 																	You can also load you your own bed or wig track files.
 																	From the <i>Annotations</i> menu, click <i>Load Basic Annotations...</i>
@@ -105,8 +91,7 @@ You can load a local file that lives on your hard drive using the *Local* button
 																	<br>
 																	<img width=434 height=125 class="centered" src="images/navigation/image016.png" alt=""/>
 																	<br>
-																</li>
-																<li>
+
 																	<strong>Adding 2D annotations</strong><br>
 																	Some of the annotations in Juicebox are marked on the main map.
 																	An example is available in the <i>GM2878 in situ MBOI primary + replicate</i> map. After opening this map, a "Data-set specific 2D features" annotations are available in the annotations menu. Use the <code>F2</code> key to toggle the visibility of 2D annotations.
