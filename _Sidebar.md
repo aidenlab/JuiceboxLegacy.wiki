@@ -1,36 +1,36 @@
 # Juicebox
 * [Download](http://www.aidenlab.org/juicebox/)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-quick-start)
-* [Tutorial](https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial)
-## Getting Oriented ##
-  ## Loading Maps (the File menu) ##
-    ### Open ###
-    ### Filtering by name ###
-    ### Recent maps ###
-    ### Dataset metrics ###
-    ### Export data ###
-  ## Loading Annotations (Annotations menu) ##
-    ### Load basic annotations ###
-    ###Loading 1D Tracks###
-    ###Adding 2D annotations###
-    ###Custom Annotations###
-    ### Load ENCODE tracks###
-    ###Configure tracks###
-  ##Editing Annotations##
-    ###Adjusting Size###
-    ###Adding/Changing Attributes###
-    ###Changing Color ###
-    ###Deleting###
-    ###Exporting Hand Annotations###
-  ## Exploring the Data ##
-    ### Navigating the map ###
-    ###Compare maps and annotations###
-    ###Multiple Maps###
-    ### Other functions ###
-    ###Change Data Views###
-  ## Bookmarks ##
-    ###Loading Location###
-    ###Save State###
+* [Tutorial](https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial)  
+  * [Getting Oriented](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#getting-oriented)  
+  * [Loading Maps (the File menu)](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-maps-the-file-menu)
+    * [Open](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#open) 
+    * [Filtering by name](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#filtering_by_name)  
+    * [Recent maps](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#recent_maps)  
+    * [Dataset metrics](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#dataset_metrics) 
+    * [Export data](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#export_data) 
+  * [Loading Annotations (Annotations menu)](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-annotations-annotations-menu) 
+    * [Load basic annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-basic-annotations)  
+    * [Loading 1D Tracks](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-1d-tracks)
+    * [Adding 2D annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#adding-2d-annotations)
+    * [Custom Annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#custom-annotations)
+    * [Load ENCODE tracks](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#load-encode-tracks)
+    * [Configure tracks](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#configure-tracks)
+  * [Editing Annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#editing-annotations)
+    * [Adjusting Size](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#adjusting-size)
+    * [Adding/Changing Attributes](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#adding-changing-attributes)
+    * [Changing Color](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#changing-color)
+    * [Deleting](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#deleting)
+    * [Exporting Hand Annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#exporting-hand-annotations)
+  * [Exploring the Data](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#exploring-the-data)
+    * [Navigating the map](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial# navigating-the-map)
+    * [Compare maps and annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#compare-maps-and-annotations)
+    * [Multiple Maps](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#multiple-maps)
+    * [Other functions](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#other-functions) 
+    * [Change Data Views](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#change-data-views)
+  * [Bookmarks](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#bookmarks)
+    * [Loading Location](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-location)
+    * [Save State](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#save-state)
 * Compile / Contribute
 * Citing Juicebox
 * [FAQ](https://github.com/theaidenlab/juicebox/wiki/FAQ)
