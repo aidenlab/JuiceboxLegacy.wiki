@@ -2,7 +2,7 @@
 * [Download](http://www.aidenlab.org/juicebox/)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-quick-start)
 * [Tutorial](https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial)
-  ## Getting Oriented ##
+## Getting Oriented ##
   ## Loading Maps (the File menu) ##
     ### Open ###
     ### Filtering by name ###
