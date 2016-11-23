@@ -1,7 +1,7 @@
 # Juicebox
 * [Download](http://www.aidenlab.org/juicebox/)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-quick-start)
-* [Tutorial](https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial)  
+* [Tutorial](https://github.com/theaidenlab/juicebox/wiki/tutorial/Juicebox-tutorial)  
 * Compile / Contribute
 * Citing Juicebox
 * [FAQ](https://github.com/theaidenlab/juicebox/wiki/FAQ)
