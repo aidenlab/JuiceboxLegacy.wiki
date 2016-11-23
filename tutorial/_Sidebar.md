@@ -37,7 +37,7 @@
       * [Straight edge](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#straight-edge)
       * [Freeze hover text, copy](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#freeze-hover-text-copy)
     * [Change Data Views](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#change-data-views)
-      * [O/E, Pearson, Expected]((https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#oe-pearson-expected)
+      * [O/E, Pearson, Expected](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#oe-pearson-expected)
       * [Color slider](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#color-slider)
       * [Normalizations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#normalizations)
   * [Bookmarks](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#bookmarks)
