@@ -7,7 +7,7 @@
   * [Dataset metrics](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#dataset-metrics) 
   * [Export data](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#export-data) 
 * [Loading Annotations (Annotations menu)](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-annotations-annotations-menu) 
-  * [Load basic annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-basic-annotations)  
+  * [Load basic annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#load-basic-annotations)  
   * [Loading 1D Tracks](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-1d-tracks)
   * [Adding 2D annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#adding-2d-annotations)
   * [Custom Annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#custom-annotations)
