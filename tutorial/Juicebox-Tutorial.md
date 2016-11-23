@@ -1,4 +1,4 @@
-## Getting Oriented ##
+# Getting Oriented #
 <img src="images/guide/juicebox1.png" width="100%" title="Juicebox map loaded" />
 
 1. **Main menu**.  From the *File* menu, you can open maps, load control maps, see dataset metrics, and export an image. From the *Annotations* menu, you can load one dimensional and two dimensional features and see them alongside the Hi-C map. From the *Bookmarks* menu, you can save your location to load it again later.														
@@ -11,11 +11,12 @@
 
 5. **Information pane**.  When the mouse moves over the heat map, the text in the pane is updated with information about the specific Hi-C pixel.  When features are loaded on the map, detailed information about them appears here.
 
-## Loading Maps (the File menu) ##
-### Open ###
+# Loading Maps (the File menu) #
+## Open ##
 From the *File* menu, clicking *Open* or *Open Control* will bring up a list of all of the Hi-C maps from our publications, including <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a>, as well as extant datasets from other labs (the Hi-C Data Archive).
 
-<img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>																<img src="images/guide/filemenu.png" class="centered"  title="File menu" />
+<img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>
+<img src="images/guide/filemenu.png" class="centered"  title="File menu" />
 																Click on the folders to find maps within that cell type.  Double-clicking on the name of a map will load it.  Alternatively, you can either click the button *Open MAPQ &gt; 0*, or select the arrow next to the button and you'll see the option to *Open MAPQ &gt; 30*.
 																You can select multiple maps to load by holding down the Ctrl key or Apple key, or by holding down the Shift key and selecting a series.
 																The maps will be summed together when loaded.
@@ -23,16 +24,16 @@ From the *File* menu, clicking *Open* or *Open Control* will bring up a list of 
 You can load a local file that lives on your hard drive using the *Local* button, or load from URL using the *URL* button.  
 																Load a control map after opening a map if you wish to see one map divided by another; more on this in the (#Exploring_the_Data)[Exploring the Data] section.
 
-### Filtering by name ###
+## Filtering by name ##
 
 When choosing to load a HiC file under the Open File menu, you will notice a text box in the bottom right corner of the Open window. This is a case-sensitive search filter that allows you to search for HIC files by name or number. If a file contains the string that you search, a file path will be opened and the matching text will be highlighted in red. You are also able to search for multiple files by separating your searches with commas. If there is a match for the other files that you search for, the text will be highlighted in other colors.
 <img width="100%" class="centered" src="images/guide/multisearch.png" alt="pic of search/multi search"/>
 
-### Recent maps ###
+## Recent maps ##
 
 The *Open Recent* menu will be populated with the maps you've opened most recently.
 
-### Dataset metrics ###
+## Dataset metrics ##
 Once you've loaded a map, *Show Dataset Metrics* displays statistics about the map.  The *About Library* tab contains information about how the experiment was conducted.  The *Statistics* tab contains quality control statistics you can use to judge the quality of the library (see the Supplemental Materials of <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a> for more).
 
 <img src="images/guide/about.png" width="49%" title="About tab" /> <img src="images/guide/stats.png" width="49%" title="Statistics tab" />  The next tabs are different graphs with other ways to visualize the statistics.  The *Pair Type* graph has each pair type versus how far apart they are.  The *Restriction* tab contains the distance from the closest restriction enzyme site.  The *Intra vs Distance* is a cumulative sum of the reads versus the distance between them.  The *MapQ* tab is a histogram of the reads at different MapQ thresholds. 
@@ -41,13 +42,13 @@ Once you've loaded a map, *Show Dataset Metrics* displays statistics about the m
 <img src="images/guide/intra.png" width="45%"  title="Intra vs Distance tab" /> 
 <img src="images/guide/mapq.png" width="45%"  title="MapQ tab" />
 
-### Export data ###
+## Export data ##
 
 Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
 
-## Loading Annotations (Annotations menu) ##
+# Loading Annotations (Annotations menu) #
 
-### Load basic annotations ###
+## Load basic annotations ##
 
 Make sure you have a Hi-C map open. From the *Annotations* menu, click *Load Basic Annotations...*
 
@@ -69,7 +70,7 @@ Additional annotations include:
 <br>Eigenvector:<br>
 <img width=434 height=87 src="images/navigation/image012.png" alt=""/>
 
-###Loading 1D Tracks###
+##Loading 1D Tracks##
 You can also load you your own bed or wig track files. From the *Annotations* menu, click *Load Basic Annotations...*
 
 <img width=411 height=357 class="centered" src="images/navigation/image014.png" alt=""/>
@@ -78,7 +79,7 @@ Click *Add 1D...*. A file explorer window will open.  Select your track file. Th
 
 <img width=434 height=125 class="centered" src="images/navigation/image016.png" alt=""/>
 
-###Adding 2D annotations###
+##Adding 2D annotations##
 
 Some of the annotations in Juicebox are marked on the main map. An example is available in the *GM2878 in situ MBOI primary + replicate* map. After opening this map, a "Data-set specific 2D features" annotations are available in the annotations menu. Use the `F2` key to toggle the visibility of 2D annotations.
 
@@ -102,7 +103,7 @@ Note:
 
 3. The file is tab delimited.
 
-###Custom Annotations###
+##Custom Annotations##
 
 You can also create custom data-specific 2D annotations to visualize peaks and domains. In order to create a custom annotation, open a Juicebox map (*GM2878 in situ MBOI primary + replicate*, for example) and hold the shift key over a region of the map. A moving cross-hairs will appear as you move the mouse.
 
@@ -117,7 +118,7 @@ To create a custom annotation for a broader region, hold the shift key and use t
 <img width=428 height=300 class="centered" src="images/navigation/rectangle.png" alt="">
 <img width=428 height=300 class="centered" src="images/navigation/square.png" alt="">
 
-### Load ENCODE tracks###
+## Load ENCODE tracks##
 
 You can also use Juicebox to display ENCODE tracks. From the *Annotations* menu, click *Load Basic Annotations...*
 
@@ -131,7 +132,7 @@ You can use free text to search through any of the track fields, or scroll throu
 
 <img width=435 height=67 class="centered" src="images/navigation/image024.png" alt=""/>							
 
-###Configure tracks###
+##Configure tracks##
 
 With some tracks, you can change basic appearance. Right click on a track and select *Configure track...*.
 
@@ -141,11 +142,11 @@ A new screen will appear, where you can change track Name, Min/Max values Scale,
 
 <img width=245 height=222 class="centered" src="images/navigation/image028.png" alt=""/>
 
-##Editing Annotations##
+#Editing Annotations#
 
 Annotations can be edited within Juicebox. Users can adjust an annotation's position, delete it, change its color, or add a text attribute to document any interesting features. Hand annotations can be edited directly, following the directions below. Loaded 2D annotations can also be edited by copying them to hand annotations. To do this, load a basic 2D annotation, then go to *Annotations* → *2D Annotations* → *Copy to Hand Annotations*. The loaded annotation can now be edited as a hand annotation.
 
-###Adjusting Size###
+##Adjusting Size##
 
 To adjust the size of the annotation, hover over the upper lefthand or lower righthand corner, inside of the annotation.
 
@@ -155,7 +156,7 @@ Click and drag the corner to the desired size. Release the mouse to create the c
 
 <img width=428 height=300 class="centered" src="images/custom/2.png" alt="">
 
-###Adding/Changing Attributes###
+##Adding/Changing Attributes##
 Attributes can be added to annotations to mark interesting features. For example, an attribute name could be "Feature Quality", and its value could be "Poor,""High," etc. To add an attribute, right click an annotation and go to *Configure Feature* → *Change Attributes*. An attribute can be added by entering a name, or descriptive category, and value. The attribute will be displayed as a part of the hover text on the righthand bar of the main window.
 
 <img width=428 height=300 class="centered" src="images/custom/3.png" alt="">
@@ -164,44 +165,45 @@ To edit an attribute, right click an annotation, go to *Configure Feature* → *
 
 <img width=428 height=300 class="centered" src="images/custom/4.png" alt="">
 
-###Changing Color ###
+##Changing Color ##
 
 The color of an annotation can be changed by right clicking an annotation and going to *Configure Feature* → *Change Color*.
 
-###Deleting###
+##Deleting##
 
 Individual annotations can be deleted by right clicking an annotation and going to *Configure Feature* → *Delete*. The last added annotation can also be removed by going to *Annotations* → *Hand Annotations* → *Undo Annotation*, or by pressing "Z", the shortcut key.
 
-###Exporting Hand Annotations###
+##Exporting Hand Annotations##
 
 A set of hand annotations can be exported by going to *Annotations* → *Hand Annotations* → *Export...* 
 
 Exported annotations can be loaded as a basic 2D annotation, by selecting the file by going to *Annotations* → *Load Basic Annotations...* → *Add 2D...*
 
-## Exploring the Data ##
+# Exploring the Data #
 
-### Navigating the map ###
+## Navigating the map ##
 
-**Chromosome drop down menu**
+##Chromosome drop down menu###
 
 In order to show different location on the map, use the chromosome selector on the top right size of the menu bar.
 
 <img width=218 height=176 class="centered" src="images/navigation/image030.png" alt=""/>
 
 Select both chromosomes for x and y axis, and click on the purple refresh arrows to load.
-																			**Mini-Map**
+
+###Mini-Map###
 
 You can also navigate the map by clicking on the birds-view map on the right side of the screen.
 
-**Choose Zoom Area**
+###Choose Zoom Area###
 
 You can use <code>alt</code> key + <code>click</code> and drag on the main map to draw a rectangle. Release the mouse to complete your selection. The map will zoom into the selected area.
 
-**Resolution slider**
+###Resolution slider###
 
 Use the resolution selector to choose zoom level. Alternatively, double-click on any area in the main map to zoom in.
 
-**Goto Box**
+###Goto Box###
 
 Use the *Goto Box* in the upper left corner, and choose a position for the X and Y axis. The format is:
 																			<center>
@@ -216,33 +218,33 @@ to clipboard. This will save the current position in the *Goto Box*. You can als
 
 You can enlarge a region while locking the resolution by using the lock button in the resolution menu. Do this by pressing the lock button, and then selecting a region using the <code>alt</code> key while dragging the mouse. The map will zoom in on the selected region, but will not change the resolution.
 
-###Compare maps and annotations###
+##Compare maps and annotations##
 
-**Control Map**
+###Control Map###
 
 After opening a Hi-C map, load a second Hi-C map as a control to compare features in the two maps. From the *File* menu, click *Open control...* and select a second map from the list. The title of Juicebox will now show both the names of map and the control loaded. Using the *Show* combo box, select *Observed* to show the main map. Using the *Show* combo box, select *Control* to show the control map. Pressing `F1` (or `fn F1`) will switch between Observed and Control mode.
 
 Using the *Show* combo box, select *Observed/Control* to show differences between the maps.
 
-###Multiple Maps###
+##Multiple Maps##
 
 You can open multiple Juicebox windows simultaneously to compare regions. Juicebox also supports location and resolution syncronization between the open windows.
 
-**Continuous Sync**
+###Continuous Sync###
 
 Open a second session of Juicebox, and open a map. Arrange the maps side by side and choose a position on one of the maps. Right click the main map, and select *Continuous Sync*. The two Juicebox sessions will show the same position. The second map will track the location in the first map until the *Continuous Sync* option is toggled off.
 
-**Single Sync**
+###Single Sync###
 
 If you are only interested in a single synchronization between the two maps, right-click the map and select *Single Sync*. This will cause the second Juicebox session to reposition to the location of the first, but will not continuously sync with the first session.
 
-### Other functions ###
-**Straight edge**
+## Other functions ##
+###Straight edge###
 Use the straight edge to highlight current mouse positions on the map and annotations. Right click on the main map, and select *Straight Edge* to toggle the feature on and off.
 
 <img width=227 height=270 class="centered" src="images/navigation/image034.png" alt=""/>
 
-**Freeze hover text, copy**
+###Freeze hover text, copy###
 While the mouse hovers over the heat map, information about the position and map features appears in the information pane on the right side. In order to freeze that pane and copy the information, right click and toggle the *Freeze Hover Text* option.		
 
 <img width=266 height=165 class="centered" src="images/navigation/image036.png" alt=""/>
@@ -251,9 +253,9 @@ Use the mouse to select the text in the information pane, and copy the data to t
 
 <img width=218 height=205 class="centered" src="images/navigation/image038.png" alt=""/>
 
-###Change Data Views###
+##Change Data Views##
 
-**O/E, Pearson, Expected**
+###O/E, Pearson, Expected###
 
 From the menu bar, select the *Show* combo box. Besides the default *Observed* view, you can also display additional options. 
 
@@ -262,7 +264,8 @@ The *Expected* view shows the expected reference map - increasing distance betwe
 The *Observed/Expected* view shows contacts as a ratio of the observed value map to the expected reference map.
 
 The *Pearson* view shows patterns of correlation between loci.
-																		**Color slider**
+
+###Color slider###
 
 Use the left and right handles of the color slider to set the minimum and maximum values for the map color range respectively. Use the <code>+</code>/<code>-</code> buttons to increase or decrease the overall slider range.
 
@@ -282,7 +285,7 @@ after
 
 <img width="100%" class=centered src="images/navigation/image046.png" alt=""/>
 
-**Normalizations**
+###Normalizations###
 
 The normalization tool gives you the option to choose between different normalization algorithms used to remove biases from the Hi-C matrix. Depending on the map viewed, different normalization options are presented. We recommend using <i>Balanced</i> - the Knight-Ruiz balancing algorithm.
 
@@ -290,13 +293,13 @@ The normalization tool gives you the option to choose between different normaliz
 
 For more information, read the supplemental materials of the <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">2014 Cell paper</a>.
 
-## Bookmarks ##
-###Loading Location###
+# Bookmarks #
+##Loading Location##
 You can use the Bookmarks menu to save and restore location and resolution data. Select *Bookmarks* and choose *Save current location*. A pop up window will appear and ask for a name to associate with the position. Enter a description for the new bookmark. Choosing *Restore saved location* will then navigate immediately to the location and resolution in the current map. The location can also be opened in another map. Saved location are kept in registry and can be used after restarting Juicebox.
 
 <img width=275 height=119 class="centered" src="images/navigation/image032.png" alt=""/>
 
-###Save State###
+##Save State##
 
 Under the Bookmarks menu, there is an option to Save current state which allows you to save your current workspace, or state, in Juicebox. A *state* includes the loaded HiC map, matrix type, location, normalization, loaded tracks, etc.
 
