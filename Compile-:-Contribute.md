@@ -81,7 +81,7 @@ sudo yum install ant
   depending on your package installer
 
 # Contributing to Juicebox
-We use [the github repository you're browsing](https://github.com/theaidenlab/juicebox) for source control.  Please feel free to report bugs or request features using the [Issues tab](https://github.com/theaidenlab/juicebox/issues).  
+We use [the github repository you're browsing](https://github.com/theaidenlab/juicebox) for source control.  Please feel free to report bugs or request features using the [Issues tab](https://github.com/theaidenlab/juicebox/issues).  If you'd like to contribute, feel free to fork our repository and send a pull request with your modifications. 
 
 ## Coding in IntelliJ
 [https://www.jetbrains.com/idea/](IntelliJ IDEA) is our preferred visual editor for Juicebox. The Community edition is free.
