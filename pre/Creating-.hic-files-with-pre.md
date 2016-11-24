@@ -15,8 +15,8 @@ The required arguments are:
 
 The optional arguments are:
 * `-d` Only calculate intra chromosome (diagonal) [false]
-* `-f <restriction site file>` Calculate fragment map. Requires restriction site 
-    file; each line should start with the chromosome name followed by the 
+* `-f <restriction site file>` Calculate fragment map. Requires [restriction site 
+    file](#restriction-site-file-format); each line should start with the chromosome name followed by the 
     position of each restriction site on that chromosome, in numeric order, and
     ending with the size of the chromosome [not set]
 * `-m <int>` Only write cells with count above threshold m [0]
