@@ -22,7 +22,7 @@ From the *File* menu, clicking *Open* or *Open Control* will bring up a list of 
 																The maps will be summed together when loaded.
 
 You can load a local file that lives on your hard drive using the *Local* button, or load from URL using the *URL* button.  
-																Load a control map after opening a map if you wish to see one map divided by another; more on this in the (#Exploring_the_Data)[Exploring the Data] section.
+																Load a control map after opening a map if you wish to see one map divided by another; more on this in the (https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#exploring-the-data)[Exploring the Data] section.
 
 ## Filtering by name ##
 
