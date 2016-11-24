@@ -12,7 +12,7 @@ Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 * explore published Hi-C experiments, via visualization or by extracting the contact map information
 
 # Juicebox Quick Start 
-1. Start by downloading Juicebox for [Windows](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe), [Mac](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg), or simply the [jar](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar)
+1. Start by downloading Juicebox for [Windows](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe), [Mac](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg), or simply the [jar](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar). Also available [here](http://www.aidenlab.org/juicebox/).
 2. Watch the video:
 
    <a href="http://www.youtube.com/watch?feature=player_embedded&v=xjNXyeUSfZM" target="_blank"><img src="http://img.youtube.com/vi/xjNXyeUSfZM/0.jpg" alt="Juicebox quick start video" width="400"  border="10" /></a>
@@ -46,10 +46,11 @@ Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 The command line tools are very powerful; they include the Arrowhead, HiCCUPS, and APA algorithms, as well as utilities for manipulating .hic files. This quick start guide shows you how to create a .hic file from your own data using the command line tools and how to extract a contact map. Check out the links to the right for more information.
 
 1. Download the [Juicebox command line tools jar](http://hicfiles.s3.amazonaws.com/internal/juicebox_tools/8.5.16/juicebox_tools.7.0.jar)
+Also available [here](http://www.aidenlab.org/commandlinetools/).
 2. Download the [test data set](data/test.txt.gz)
 3. Type 
     `java -jar juicebox_tools.7.0.jar pre data/test.txt.gz data/test.hic hg19`
-  The format of the input txt.gz file is explained [here](broken).
+  The format of the input txt.gz file is explained [here]().
 4. A .hic file should be produced. In Juicebox, click File -> Open.. and then
     click the Local button at the bottom of the dialog. Navigate to the data/ 
     directory and click on test.hic
