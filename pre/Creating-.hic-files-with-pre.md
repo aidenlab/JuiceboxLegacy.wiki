@@ -129,7 +129,7 @@ The restriction file format is whitespace delimited and contains one line for ea
 2 11514 11874 12160 ... 243199373
 3 60138 60662 60788 ... 198022430
 ```
-On chromosome 1, `GATC` appears first at 11160, then at 12411, then at 12461, and so on.  On chromosome 2, `GATC` appears first at 11514, then at 11874, then at 12160, etc.  The last field is the size of the chromosome.
+On chromosome 1, the DpnII cutting sequence *GATC* appears first at 11160, then at 12411, then at 12461, and so on.  On chromosome 2, *GATC* appears first at 11514, then at 11874, then at 12160, etc.  The last field is the size of the chromosome.
 
 You can find some commonly used restriction site files on [our Box mirror](https://bcm.box.com/s/19807ji76uy20cd1wau9g146nypsv2u0).
 
