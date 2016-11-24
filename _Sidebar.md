@@ -6,8 +6,8 @@
 # Juicebox Tools
 * [Download](http://www.aidenlab.org/commandlinetools/)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-tools-quick-start)
-* [Creating .hic files with pre]
-* [Extracting data from .hic files with dump]
+* [Creating .hic files with pre](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre)
+* [Extracting data from .hic files with dump](https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump)
 * [Feature annotation with Arrowhead, HiCCUPS, and APA]
 
 # General
