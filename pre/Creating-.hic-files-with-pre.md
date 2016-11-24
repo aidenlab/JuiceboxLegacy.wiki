@@ -36,11 +36,11 @@ A whitespace separated file that contains, on each line
 <readname> <str1> <chr1> <pos1> <frag1> <str2> <chr2> <pos2> <frag2> <mapq1> <mapq2>
 ```
 
-*str = strand (0 for forward, anything else for reverse)
-*chr = chromosome (must be a chromosome in the genome)
-*pos = position
-*frag = restriction site fragment
-*mapq = mapping quality score
+* str = strand (0 for forward, anything else for reverse)
+* chr = chromosome (must be a chromosome in the genome)
+* pos = position
+* frag = restriction site fragment
+* mapq = mapping quality score
 
 If not using the restriction site file option, frag will be ignored, but please see above note on dummy values. If not using mapping quality filter, mapq will be ignored. readname and strand are also not currently stored within .hic files.
 
@@ -49,10 +49,10 @@ If not using the restriction site file option, frag will be ignored, but please 
 ```
 <str1> <chr1> <pos1> <frag1> <str2> <chr2> <pos2> <frag2>
 ```
-*str = strand (0 for forward, anything else for reverse)
-*chr = chromosome (must be a chromosome in the genome)
-*pos = position
-*frag = restriction site fragment
+* str = strand (0 for forward, anything else for reverse)
+* chr = chromosome (must be a chromosome in the genome)
+* pos = position
+* frag = restriction site fragment
 
 If not using the restriction site file option, frag will be ignored, but please see above note on dummy values. readname and strand are also not currently stored within *.hic* files.
 
@@ -63,11 +63,11 @@ A whitespace separated file that contains, on each line
 ```
 <str1> <chr1> <pos1> <frag1> <str2> <chr2> <pos2> <frag2> <score>
 ```
-*str = strand (0 for forward, anything else for reverse)
-*chr = chromosome (must be a chromosome in the genome)
-*pos = position
-*frag = restriction site fragment
-*score = the score imputed to this read
+* str = strand (0 for forward, anything else for reverse)
+* chr = chromosome (must be a chromosome in the genome)
+* pos = position
+* frag = restriction site fragment
+* score = the score imputed to this read
 
 If not using the restriction site file option, frag will be ignored, but please see above note on dummy values. readname and strand are also not currently stored within *.hic* files.
 
@@ -78,13 +78,14 @@ A whitespace separated file that contains, on each line
 ```
 <str1> <chr1> <pos1> <frag1> <str2> <chr2> <pos2> <frag2> <mapq1> <cigar1> <sequence1> <mapq2> <cigar2> <sequence2> <readname1> <readname2>
 ```
-*str = strand (0 for forward, anything else for reverse)
-*chr = chromosome (must be a chromosome in the genome)
-*pos = position
-*frag = restriction site fragment
-*mapq = mapping quality score
-*cigar = cigar string as reported by aligner
-*sequence = DNA sequence
+* str = strand (0 for forward, anything else for reverse)
+* chr = chromosome (must be a chromosome in the genome)
+* pos = position
+* frag = restriction site fragment
+* mapq = mapping quality score
+* cigar = cigar string as reported by aligner
+* sequence = DNA sequence
+
 If not using the restriction site file option, frag will be ignored, but please see above note on dummy values. If not using mapping quality filter, mapq will be ignored. readname, strand, cigar, and sequence are also not currently stored within *.hic* files.
 
 # Examples
