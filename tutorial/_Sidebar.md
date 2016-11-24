@@ -24,6 +24,7 @@
     * [Exporting Hand Annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#exporting-hand-annotations)
   * [Exploring the Data](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#exploring-the-data)
     * [Navigating the map](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#navigating-the-map)
+      * [Chromosomes](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#chromosome-drop-down-menu)
       * [Mini-Map](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#mini-map)
       * [Choose Zoom Area](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#choose-zoom-area)
       * [Resolution slider](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#resolution-slider)
