@@ -12,5 +12,5 @@
 
 # General
 * [Compile / Contribute](https://github.com/theaidenlab/juicebox/wiki/Compile-:-Contribute)
-* Citing Juicebox
+* [Citing Juicebox](https://github.com/theaidenlab/juicebox/wiki/Citing-Juicebox)
 * [FAQ](https://github.com/theaidenlab/juicebox/wiki/FAQ)
