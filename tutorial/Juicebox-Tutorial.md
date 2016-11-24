@@ -183,7 +183,7 @@ Exported annotations can be loaded as a basic 2D annotation, by selecting the fi
 
 ## Navigating the map ##
 
-##Chromosome drop down menu###
+###Chromosome drop down menu###
 
 In order to show different location on the map, use the chromosome selector on the top right size of the menu bar.
 
