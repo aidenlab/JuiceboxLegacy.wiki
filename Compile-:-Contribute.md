@@ -13,7 +13,7 @@ Juicebox.
 # Running from the jar #
 To launch the Juicebox application from command line, type
 ```java 
-java -Xms512m -Xmx2048m -jar Juicebox.jar```
+java -Xms512m -Xmx2048m -jar Juicebox.jar
 ```
 To launch the command line tools, run the shell script [juicebox](https://github.com/theaidenlab/juicer/blob/master/UGER/scripts/juicebox) on Unix or
 MacOS or type
@@ -21,10 +21,10 @@ MacOS or type
 java -Xms512m -Xmx2048m -jar juicebox_tools.jar
 ```
 
-Note that the name of the command line tools jar might change depending on the version you downloaded and the name given in the build.xml file.
+Note that the name of the command line tools jar might change depending on the version you downloaded and the name given in the `build.xml` file.
 
-Also note that the -Xms512m flag sets the minimum memory heap size at 512 megabytes, and
-the -Xmx2048m flag sets the maximum size at 2048 megabytes (2 gigabytes). These
+Also note that the `-Xms512m` flag sets the minimum memory heap size at 512 megabytes, and
+the `-Xmx2048m` flag sets the maximum size at 2048 megabytes (2 gigabytes). These
 values may be adjusted as appropriate for your machine.
 
 # Compiling Jars from Source Files #
@@ -34,7 +34,9 @@ values may be adjusted as appropriate for your machine.
    juicebox.properties file with the proper Java JDK Address.
 3. Open the command line, navigate to the folder containing the build.xml file
    and type
+   ```
      ant
+   ```
    The process should take no more than a minute to build on most machines.
 4. The jars are written to the directory out/.  You can change this by editing
    the build.xml file.
@@ -45,7 +47,7 @@ For Windows/Mac/Linux, the Java 1.8 JDK can be installed from here:
 
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-(Alternative) For Ubuntu/LinuxMint
+(Alternative) For Ubuntu/Linux
 
 http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/
 
@@ -69,9 +71,13 @@ brew install ant
 
 ###Linux###
   In the command prompt, type
-    `sudo apt-get install ant`
+```
+sudo apt-get install ant
+```
   or
-    `sudo yum install ant`
+```    
+sudo yum install ant
+```
   depending on your package installer
 
 # Contributing to Juicebox
@@ -97,14 +103,14 @@ The former turns on all warnings, the latter gives some flexibility since some p
         HiCTools.java is the main method class for the analysis/CLT portion.
 
 * For the GUI under VM Options:
-
+  ``` 
         -Xmx2000m
         -Djnlp.loadMenu="http://hicfiles.tc4ga.com/juicebox.properties"
-
+  ```
 * For the CLT use
-
+   ```
         -Xmx2000m
-
+   ```
 * Note that the `Xmx2000m` flag sets the maximum memory heap size to 2GB.
 Depending on your computer you might want more or less.
 Some tools will break if there's not enough memory and the file is too large,
