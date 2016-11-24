@@ -1,10 +1,15 @@
-----
-Dump
-----
+The Juicebox tools command *dump* is used to extract data from .hic files. The .hic files can be local or stored on a web-accessible server. 
+
+For programmatic access to .hic files, please see [straw, our fast data extraction software](https://github.com/theaidenlab/straw/wiki)
+
+# Usage #
+```
+     juicebox dump <observed/oe/pearson/norm/eigenvector> <NONE/VC/VC_SQRT/KR> <hicFile(s)> <chr1> <chr2> <BP/FRAG> <binsize>
+```
 The “dump” command takes 7 arguments and produces text in sparse matrix format
 (row, column, value). Hi-C matrices are symmetric. Here are the arguments:
 * The kind of matrix you would like to dump. Must be one of 
-observed/oe/norm/expected. The latter 2 will produce vectors.  
+observed/oe/norm/expected/eigenvector. The latter 3 will produce vectors.  
 * The kind of normalization you want to apply. Must be one of 
 NONE/VC/VC_SQRT/KR. VC is vanilla coverage, VC_SQRT is square root of vanilla 
 coverage, and KR is Knight-Ruiz or Balanced normalization.
