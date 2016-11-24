@@ -11,6 +11,6 @@
 * [Feature annotation with Arrowhead, HiCCUPS, and APA]
 
 # General
-* [Compile / Contribute](https://github.com/theaidenlab/juicebox/wiki/Compile---Contribute)
+* [Compile / Contribute](https://github.com/theaidenlab/juicebox/wiki/Compile-:-Contribute)
 * Citing Juicebox
 * [FAQ](https://github.com/theaidenlab/juicebox/wiki/FAQ)
