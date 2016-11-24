@@ -46,6 +46,10 @@ Once you've loaded a map, *Show Dataset Metrics* displays statistics about the m
 
 Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
 
+## Changing the menu ##
+You can create your own menu by creating a properties file and typing `F10` to load it.  The format of the properties file is as follows:
+(TBA)
+
 # Loading Annotations (Annotations menu) #
 
 ## Load basic annotations ##
