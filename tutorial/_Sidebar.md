@@ -44,16 +44,15 @@
   * [Bookmarks](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#bookmarks)
     * [Loading Location](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#loading-location)
     * [Save State](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#save-state)
-* Compile / Contribute
-* Citing Juicebox
-* [FAQ](https://github.com/theaidenlab/juicebox/wiki/FAQ)
 
 # Juicebox Tools
 * [Download](http://www.aidenlab.org/commandlinetools/)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-tools-quick-start)
-* Creating .hic files with pre
-* Extracting data from .hic files with dump
-* APA
-* Arrowhead
-* HiCCUPS
+* [Creating .hic files with pre](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre)
+* [Extracting data from .hic files with dump](https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump)
+* [Feature annotation with Arrowhead, HiCCUPS, and APA](https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-and-APA)
+
+# General
+* [Compile / Contribute](https://github.com/theaidenlab/juicebox/wiki/Compile-:-Contribute)
+* [Citing Juicebox](https://github.com/theaidenlab/juicebox/wiki/Citing-Juicebox)
 * [FAQ](https://github.com/theaidenlab/juicebox/wiki/FAQ)
