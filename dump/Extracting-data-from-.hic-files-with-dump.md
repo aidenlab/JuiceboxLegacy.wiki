@@ -24,6 +24,8 @@ FRAG is fragment delimited.
 100, 50, 20, 5, 2, 1>
 * The output file
 
+There are two optional boolean flags, `-v` for verbose mode and `-p` for allowing Pearson's and eigenvector calculations at all resolutions.  Pearson's at high resolution can be slow, computationally expensive, and the matrices / vector at high resolution is noisy. 
+
 # Examples #
 ```
 java -jar juicebox_tools.jar dump observed KR https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic 1:20480000:40960000 1:20480000:40960000 BP 10000 combined_10Kb.txt
