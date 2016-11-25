@@ -2,8 +2,6 @@ The Juicebox tools command *dump* is used to extract data from .hic files. The .
 
 For programmatic access to .hic files, please see [straw, our fast data extraction software](https://github.com/theaidenlab/straw/wiki)
 
-(To be completed, in the meantime also see http://www.aidenlab.org/commandlinetools/docs.html )
-
 # Usage #
 ```
 juicebox dump <observed/oe/pearson/norm/expected/eigenvector> <NONE/VC/VC_SQRT/KR> <hicFile(s)> <chr1>[:x1:x2] <chr2>[:y1:y2] <BP/FRAG> <binsize> <outfile>
