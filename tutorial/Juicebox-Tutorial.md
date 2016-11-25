@@ -47,8 +47,32 @@ Once you've loaded a map, *Show Dataset Metrics* displays statistics about the m
 Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
 
 ## Changing the menu ##
-You can create your own menu by creating a properties file and typing `F10` to load it.  The format of the properties file is as follows:
-(TBA)
+You can create your own menu by creating a properties file and typing `F10` to load it.  The default properties file is http://hicfiles.tc4ga.com/juicebox.properties  
+
+Here are some lines from the properties file:
+```
+1Cell_2014 = root, Rao and Huntley et al. | Cell 2014
+GM12878 = 1Cell_2014, GM12878 (human)
+GM12878_1in_situ = GM12878, in situ MboI
+
+#Under GM12878 in-situ MboI menu
+GM12878_1in_situ_1combined = GM12878_1in_situ, primary+replicate (4.9B), https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic
+GM12878_1in_situ_2primary = GM12878_1in_situ, primary (2.6B), https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/primary.hic
+GM12878_1in_situ_3replicate = GM12878_1in_situ, replicate (2.3B), https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/replicate.hic
+```
+The keys will be sorted before they are added, so you may need to have numbers in the titles to preserve ordering. 
+
+There are two types of properties: folders and items.  A folder is described by:
+```
+key = parent_key, text_to_be_displayed
+```
+The parent_key must appear in earlier sorted order in the file before the current key.
+
+The item is the actual .hic map.  
+```
+key = parent_key, text_to_be_displayed, URL_or_file_location
+```
+For MAPQ > 30 maps, Juicebox searches for the same filename but with `_30.hic` as the extension; so for the primary+replicate example above, Juicebox searches for `https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined_30.hic` when MAPQ > 30 is selected.
 
 # Loading Annotations (Annotations menu) #
 
@@ -205,7 +229,9 @@ You can use <code>alt</code> key + <code>click</code> and drag on the main map t
 
 ###Resolution slider###
 
-Use the resolution selector to choose zoom level. Alternatively, double-click on any area in the main map to zoom in.
+Use the resolution selector to choose zoom level. To switch between base-pair delimited resolutions and fragment-delimited resolutions, click on the blue *Resolution* label.
+
+Alternatively, double-click on any area in the main map to zoom in.
 
 ###Goto Box###
 
@@ -218,7 +244,7 @@ chr1:39500001-39750000:250000
 The Resolution is optional. You can also right-click in the heat map and select copy position
 to clipboard. This will save the current position in the *Goto Box*. You can also search for a human or mouse gene using its official symbol (e.g. **HOXC9**).
 
-<b>Superzoom</b>
+###Superzoom###
 
 You can enlarge a region while locking the resolution by using the lock button in the resolution menu. Do this by pressing the lock button, and then selecting a region using the <code>alt</code> key while dragging the mouse. The map will zoom in on the selected region, but will not change the resolution.
 
@@ -228,7 +254,7 @@ You can enlarge a region while locking the resolution by using the lock button i
 
 After opening a Hi-C map, load a second Hi-C map as a control to compare features in the two maps. From the *File* menu, click *Open control...* and select a second map from the list. The title of Juicebox will now show both the names of map and the control loaded. Using the *Show* combo box, select *Observed* to show the main map. Using the *Show* combo box, select *Control* to show the control map. Pressing `F1` (or `fn F1`) will switch between Observed and Control mode.
 
-Using the *Show* combo box, select *Observed/Control* to show differences between the maps.
+Using the *Show* combo box, select *Observed/Control* to show differences between the maps.  You can also see the differences in *VS* mode, which will have the observed map below the diagonal and the control map above the diagonal.  *DIFF* subtracts the control from the observed.
 
 ##Multiple Maps##
 
@@ -275,7 +301,7 @@ Use the left and right handles of the color slider to set the minimum and maximu
 
 <img width=218 height=76 class="centered" src="images/navigation/image040.png" alt=""/>
 
-You can also click the <i>Color Range</i> label to set the minimum and maximum values using a dialog box.
+You can also click the *Color Range* label to set the minimum and maximum values using a dialog box.
 
 <img width=146 height=144 class="centered" src="images/navigation/image042.png" alt="">
 
