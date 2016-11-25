@@ -23,7 +23,12 @@ The optional arguments are:
 * `-q <int>` Filter by MAPQ score greater than or equal to q [not set]
 * `-c <chromosome ID>` Only calculate map on specific chromosome [not set]
 * `-r <comma-separated lists of resolutions>` Only calculate specific resolutions [not set]
+* `-t <tmpDir>` Set a temporary directory for writing 
+* `-s <statistics file>` Add the text statistics file to the Hi-C file header
+* `-g <graphs file>` Add the text graphs file to the Hi-C file header
+* `-n` Don't normalize the matrices
 * `-v` Verbose mode
+* `-h` Print help and exit
 
 # File format
 The *pre* command accepts several formats.
@@ -132,6 +137,9 @@ The restriction file format is whitespace delimited and contains one line for ea
 On chromosome 1, the DpnII cutting sequence *GATC* appears first at 11160, then at 12411, then at 12461, and so on.  On chromosome 2, *GATC* appears first at 11514, then at 11874, then at 12160, etc.  The last field is the size of the chromosome.
 
 You can find some commonly used restriction site files on [our Box mirror](https://bcm.box.com/s/19807ji76uy20cd1wau9g146nypsv2u0).
+
+# Statistics and graphs file formats
+TBA - information on how to create a properly formatted statistics and graphs file so that the "Dataset Metrics" tab in Juicebox will look normal.  For now, see the [statistics.pl file in Juicer](https://github.com/theaidenlab/juicer/blob/master/UGER/scripts/statistics.pl) for an example.
 
 # Further technical details about .hic files
 You can find the file specification for .hic files [here](https://github.com/theaidenlab/juicebox/blob/master/HiC_format_v8.docx) and in the [supplementary table](http://www.cell.com/cms/attachment/2065039642/2066196727/mmc2.xlsx) to our Juicer paper. The [supplementary materials]
