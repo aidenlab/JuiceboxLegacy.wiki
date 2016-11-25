@@ -29,6 +29,7 @@
       * [Choose Zoom Area](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#choose-zoom-area)
       * [Resolution slider](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#resolution-slider)
       * [Goto Box](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#goto-box)
+      * [Superzoom](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#superzoom)
     * [Compare maps and annotations](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#compare-maps-and-annotations)
       * [Control Map](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#control-map)
     * [Multiple Maps](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#multiple-maps)
