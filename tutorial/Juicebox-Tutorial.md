@@ -18,11 +18,12 @@ From the *File* menu, clicking *Open* or *Open Control* will bring up a list of 
 <img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>
 <img src="images/guide/filemenu.png" class="centered"  title="File menu" />
 																Click on the folders to find maps within that cell type.  Double-clicking on the name of a map will load it.  Alternatively, you can either click the button *Open MAPQ &gt; 0*, or select the arrow next to the button and you'll see the option to *Open MAPQ &gt; 30*.
-																You can select multiple maps to load by holding down the Ctrl key or Apple key, or by holding down the Shift key and selecting a series.
-																The maps will be summed together when loaded.
 
-You can load a local file that lives on your hard drive using the *Local* button, or load from URL using the *URL* button.  
-																Load a control map after opening a map if you wish to see one map divided by another; more on this in the [Exploring the Data](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#exploring-the-data) section.
+You can select multiple maps to load by holding down the Ctrl key or Apple key, or by holding down the Shift key and selecting a series.  The maps will be summed together when loaded.
+
+You can load a local file that lives on your hard drive using the *Local* button, or load from URL using the *URL* button.
+
+Load a control map after opening a map if you wish to see one map divided by another; more on this in the [Exploring the Data](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#exploring-the-data) section.
 
 ## Filtering by name ##
 
