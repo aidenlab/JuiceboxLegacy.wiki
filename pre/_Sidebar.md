@@ -12,7 +12,7 @@
     * [Medium format (most common)](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#medium-format-most-common)
     * [Short format](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#short-format)
     * [Short with score format](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#short-with-score-format)
-    * [Long format]https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#long-format)
+    * [Long format](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#long-format)
   * [Examples](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#examples)
   * [Restriction site file format](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#restriction-site-file-format)
   * [Statistics and graphs file formats](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#statistics-and-graphs-file-formats)
