@@ -6,7 +6,7 @@ If you would like to download a local version of a .hic file, check out the GEO 
 You can also parse the default properties file at http://hicfiles.tc4ga.com/juicebox.properties to grab the web address of the file you're interested in.
 
 # How do I create my own .hic files from my own data?
-Check out the Juicebox command line tools [pre command]
+Check out the Juicebox command line tools [pre command](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre)
 
 # Error: the chromosome combination appears in multiple blocks
 Please see [this thread](http://www.aidenlab.org/forum.html?place=msg%2F3d-genomics%2F2w1OGHo5XdM%2FcIiHCuP_AQAJ)
