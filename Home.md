@@ -6,10 +6,11 @@
 3. [Juicebox Tools Quick Start](#juicebox-tools-quick-start)
 
 # What is Juicebox?
-Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
+Juicebox is analysis and visualization software for Hi-C experiments. Using Juicebox, you can
 * visualize Hi-C experiments together with genes, other Seq data, two dimensional features (loops/domains), and more
 * create your own .hic files from your own data to analyze and visualize
 * explore published Hi-C experiments, via visualization or by extracting the contact map information
+* automatically annotate peaks and contact domains and other analysis
 
 # Juicebox Quick Start 
 1. Start by downloading Juicebox for [Windows](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe), [Mac](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg), or simply the [jar](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar). Also available [here](http://www.aidenlab.org/juicebox/).
