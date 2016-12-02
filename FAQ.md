@@ -9,7 +9,7 @@ You can also parse the default properties file at http://hicfiles.tc4ga.com/juic
 Check out the Juicebox command line tools [pre command](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre)
 
 # What's the format of the restriction site file?
-See https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#restriction-site-file-format
+See [these directions](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#restriction-site-file-format)
 
 # Error: the chromosome combination appears in multiple blocks
 Please see [this thread](http://www.aidenlab.org/forum.html?place=msg%2F3d-genomics%2F2w1OGHo5XdM%2FcIiHCuP_AQAJ)
