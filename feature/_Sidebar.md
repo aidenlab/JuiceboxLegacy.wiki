@@ -13,6 +13,7 @@
   * [Finding Chromatin Loops (HiCCUPS)](https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder#finding-chromatin-loops-hiccups)
   * [Aggregate Peak Analysis (APA)](https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder#aggregate-peak-analysis-apa)
   * [Finding DNA Motifs for Loops (MotifFinder)](https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder#finding-dna-motifs-for-loops-motiffinder)
+
 # General
 * [Compile / Contribute](https://github.com/theaidenlab/juicebox/wiki/Compile-:-Contribute)
 * [Citing Juicebox](https://github.com/theaidenlab/juicebox/wiki/Citing-Juicebox)
