@@ -3,6 +3,8 @@ You can use Juicebox and Juicebox command line tools directly on URLs. Check out
 
 If you would like to download a local version of a .hic file, check out the GEO repository for the experiment. We have also put some maps up in a [Box mirror](https://bcm.app.box.com/v/aidenlab)
 
+You can also parse the default properties file at http://hicfiles.tc4ga.com/juicebox.properties to grab the web address of the file you're interested in.
+
 # How do I create my own .hic files from my own data?
 Check out the Juicebox command line tools [pre command]
 
