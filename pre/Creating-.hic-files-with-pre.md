@@ -138,6 +138,8 @@ On chromosome 1, the DpnII cutting sequence *GATC* appears first at 11160, then 
 
 You can find some commonly used restriction site files on [our Box mirror](https://bcm.box.com/s/19807ji76uy20cd1wau9g146nypsv2u0).
 
+The Juicer script [generate site positions](https://github.com/theaidenlab/juicer/blob/master/misc/generate_site_positions.py) creates this file from a given genome and restriction site.
+
 # Statistics and graphs file formats
 TBA - information on how to create a properly formatted statistics and graphs file so that the "Dataset Metrics" tab in Juicebox will look normal.  For now, see the [statistics.pl file in Juicer](https://github.com/theaidenlab/juicer/blob/master/UGER/scripts/statistics.pl) for an example.
 
