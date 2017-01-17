@@ -4,7 +4,7 @@
 * [Tutorial](https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial)  
 
 # Juicebox Tools
-* [Download](http://www.aidenlab.org/commandlinetools/)
+* [Download](https://github.com/theaidenlab/juicebox/wiki/Download)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-tools-quick-start)
 * [Creating .hic files with pre](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre)
   * [Usage](https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre#usage)
