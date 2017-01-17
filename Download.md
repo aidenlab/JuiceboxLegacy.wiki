@@ -1,4 +1,4 @@
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe" align="right"><img src="images/winlogo.png" width=100/></a><a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe">Juicebox for Windows</a>
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe" align="middle"><img src="images/winlogo.png" width=100/></a><a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe">Juicebox for Windows</a>
 <table border=0>
 <tr><td><a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg"><img src="images/maclogo.png" width=100/></a></td><td><a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg">Juicebox for Mac</a></td></tr>
 </table>
