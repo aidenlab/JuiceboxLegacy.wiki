@@ -1,4 +1,4 @@
-![Windows](images/winlogo.png)[Juicebox for Windows](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe)
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe"><img src="images/winlogo.png" width=100/>Juicebox for Windows</a>
 
 ![Mac](images/maclogo.png)[Juicebox for Mac](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg)
 
