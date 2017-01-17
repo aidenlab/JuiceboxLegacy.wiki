@@ -1,5 +1,5 @@
 # Juicebox
-* [Download](http://www.aidenlab.org/juicebox/)
+* [Download](https://github.com/theaidenlab/juicebox/wiki/Download)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-quick-start)
 * [Tutorial](https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial)  
   * [Getting Oriented](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#getting-oriented)  
