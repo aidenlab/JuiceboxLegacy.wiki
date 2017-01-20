@@ -1,5 +1,5 @@
 <p align=center>
-<img src="https://github.com/theaidenlab/juicebox/wiki/images/logo.png" alt="JuiceboxLogo" align=center /> 
+<img src="images/Overview_graphic_juicebox_pre.png" alt="Juicebox" align=center /> 
 </p>
 1. [What is Juicebox?]()
 2. [Juicebox Quick Start](#juicebox-quick-start)
