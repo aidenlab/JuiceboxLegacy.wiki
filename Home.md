@@ -1,13 +1,7 @@
 <img src="https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png" width=150 align=top/><a href="https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre"><img src="https://github.com/theaidenlab/juicebox/wiki/images/pre.png" width=150/></a>
-<a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/hic_files_live.png" width=150 /></a><img src="https://github.com/theaidenlab/juicebox/wiki/images/straw_out.png" width=150 align=right/><img src="https://github.com/theaidenlab/juicebox/wiki/images/juicebox_live.png" width=450 /><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/feature_annotation_normal.png" width=150 /></a><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/visualization_normal.png" width=150 /></a><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/data_extraction_normal.png" width=150 /></a>
+<a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/hic_files_live.png" width=150 /></a><img src="https://github.com/theaidenlab/juicebox/wiki/images/straw_out.png" width=150 align=right/><img src="https://github.com/theaidenlab/juicebox/wiki/images/juicebox_live.png" width=450 /><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/feature_annotation_normal.png" width=150 align=left /></a><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/visualization_normal.png" width=150 align=left/></a><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/data_extraction_normal.png" width=150 align=left/></a>
 
-<table>
-<tr><td><img src="https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png" width=150 align=top/></td><td><img src="https://github.com/theaidenlab/juicebox/wiki/images/pre.png" width=150/></td><td><img src="https://github.com/theaidenlab/juicebox/wiki/images/hic_files_live.png" width=150 /></td><td rowspan=2><img src="https://github.com/theaidenlab/juicebox/wiki/images/straw_out.png" width=150 align=right/></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-</table>
+
 
 1. [What is Juicebox?]()
 2. [Juicebox Quick Start](#juicebox-quick-start)
