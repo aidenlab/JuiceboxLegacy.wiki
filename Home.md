@@ -1,5 +1,7 @@
 <p align=center>
-<a style="background-image: url(https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox_pre.png); background-position: 0 0; font-size: 0px ;"></a><a style="background-image: url(https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png); background-position: 0 0; font-size: 0px ;"></a>
+[![alt text][2]][1] 
+[1]: https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre
+[2]: https://github.com/theaidenlab/juicebox/wiki/images/pre.png (Creating .hic files with Juicebox Pre) 
 </p>
 1. [What is Juicebox?]()
 2. [Juicebox Quick Start](#juicebox-quick-start)
