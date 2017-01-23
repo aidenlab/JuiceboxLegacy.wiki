@@ -3,10 +3,10 @@
 
 <table>
 <tr><td></td><td></td><td></td><td rowspan=4></td></tr>
-<tr><td></td><td></td><td></td><td ></td></tr>
-<tr><td></td><td></td><td></td><td ></td></tr>
-<tr><td></td><td></td><td></td><td ></td></tr>
-<tr><td></td><td></td><td></td><td ></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
 </table>
 
 1. [What is Juicebox?]()
