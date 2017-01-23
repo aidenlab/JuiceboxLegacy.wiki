@@ -1,9 +1,9 @@
 <img src="https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png" width="33%" align=bottom/><a href="https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre"><img src="https://github.com/theaidenlab/juicebox/wiki/images/pre.png" width="33%" align=bottom/></a>
 <a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/hic_files_live.png" width="33%" align=bottom/></a><a href="https://github.com/theaidenlab/juicebox/wiki/"><img src="https://github.com/theaidenlab/juicebox/wiki/images/juicebox_live.png" width="100%" align=top/><a href="https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder"><img src="https://github.com/theaidenlab/juicebox/wiki/images/feature_annotation_normal.png" width="33%" align=top/></a><a href="https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial"><img src="https://github.com/theaidenlab/juicebox/wiki/images/visualization_normal.png" width="33%" align=top/></a><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/data_extraction_normal.png" width="34%" align=top/></a>
 
-<map name="mymap" id="mymap">
-  <area shape="rect" coords="0,0,100,100" alt="Sun" href="https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder">
-  <area shape="rect" coords="100,100,200,200" alt="Mercury" href="mercur.htm">
+<map name="mymap">
+  <area shape="rect" coords="0,0,500,500" alt="Sun" href="https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder">
+  <area shape="rect" coords="500,500,200,200" alt="Mercury" href="mercur.htm">
   <area shape="circle" coords="124,58,8" alt="Venus" href="venus.htm">
 </map>
 
