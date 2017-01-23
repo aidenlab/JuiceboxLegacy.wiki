@@ -1,6 +1,7 @@
-[![alt text][2]][1] 
-[1]: https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre
-[2]: https://github.com/theaidenlab/juicebox/wiki/images/pre.png (Creating .hic files with Juicebox Pre) 
+![alt text][2][![alt text][prelogo]][prelink] 
+[2]: https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png
+[prelink]: https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre
+[prelogo]: https://github.com/theaidenlab/juicebox/wiki/images/pre.png (Creating .hic files with Juicebox Pre) 
 
 1. [What is Juicebox?]()
 2. [Juicebox Quick Start](#juicebox-quick-start)
