@@ -1,9 +1,7 @@
 <img src="https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png" width=200><a href="https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre"><img src="https://github.com/theaidenlab/juicebox/wiki/images/pre.png" width=200></a><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/hic_files_live.png" width=200></a><a href="https://github.com/theaidenlab/juicebox/wiki/"><img src="https://github.com/theaidenlab/juicebox/wiki/images/juicebox_live.png" width=600></a><a href="https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder"><img src="https://github.com/theaidenlab/juicebox/wiki/images/feature_annotation_normal.png" width=200 align=top></a><a href="https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial"><img src="https://github.com/theaidenlab/juicebox/wiki/images/visualization_normal.png" width=200 align=top></a><a href="https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump"><img src="https://github.com/theaidenlab/juicebox/wiki/images/data_extraction_normal.png" width=200 align=top></a>
 
 
-<img src="https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png" width="100%" alt="Overview" usemap="<area shape="rect" coords="0,0,500,500" alt="Sun" href="https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder">
-  <area shape="rect" coords="500,500,200,200" alt="Mercury" href="mercur.htm">
-  <area shape="circle" coords="124,58,8" alt="Venus" href="venus.htm">">
+<img src="https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png" width="100%" alt="Overview" usemap="#mymap">
 
 
 
@@ -79,3 +77,9 @@ Also available [here](http://www.aidenlab.org/commandlinetools/).
       `java -jar juicebox_tools.7.0.jar dump observed KR data/test.hic 1 1 BP 2500000 chr1.txt`
 10. The file chr1.txt contains the observed matrix of chromosome 1 with 
     KR (Balanced) normalization at 2.5Mb resolution.
+
+<map name="mymap">
+<area shape="rect" coords="0,0,500,500" alt="Sun" href="https://github.com/theaidenlab/juicebox/wiki/Feature-annotation-with-Arrowhead,-HiCCUPS,-APA,-and-MotifFinder">
+  <area shape="rect" coords="500,500,200,200" alt="Mercury" href="mercur.htm">
+  <area shape="circle" coords="124,58,8" alt="Venus" href="venus.htm">
+</map>
