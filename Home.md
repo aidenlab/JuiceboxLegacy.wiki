@@ -1,5 +1,7 @@
-![alt text][2][![alt text][prelogo]][prelink] 
-[2]: https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png
+![alt text][juicerlogo][![alt text][prelogo]][prelink][![alt text][hicfileslogo]][hicfileslink]  
+[hicfileslogo]: https://github.com/theaidenlab/juicebox/wiki/images/hic_files_live.png
+[hicfileslink]: https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre
+[juicerlogo]: https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png
 [prelink]: https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre
 [prelogo]: https://github.com/theaidenlab/juicebox/wiki/images/pre.png (Creating .hic files with Juicebox Pre) 
 
