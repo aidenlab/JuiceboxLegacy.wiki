@@ -1,5 +1,5 @@
 <p align=center>
-<a href="Target URL"><img src="https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png" onmouseover="this.src='https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox_pre.png'"  onmouseout="this.src='https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png'" alt="Juicebox" align=center  /></a>
+<a style="background-image: url(https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox_pre.png); background-position: 0 0; font-size: 0px ;"></a><a style="background-image: url(https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png); background-position: 0 0; font-size: 0px ;"></a>
 </p>
 1. [What is Juicebox?]()
 2. [Juicebox Quick Start](#juicebox-quick-start)
