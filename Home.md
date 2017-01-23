@@ -1,9 +1,4 @@
-![alt text][juicerlogo][![alt text][prelogo]][prelink][![alt text][hicfileslogo]][hicfileslink]  
-[hicfileslogo]: https://github.com/theaidenlab/juicebox/wiki/images/hic_files_live.png
-[hicfileslink]: https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre
-[juicerlogo]: https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png
-[prelink]: https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre
-[prelogo]: https://github.com/theaidenlab/juicebox/wiki/images/pre.png (Creating .hic files with Juicebox Pre) 
+<img src="https://github.com/theaidenlab/juicebox/wiki/images/juicer_out.png" width=100 /><a href="https://github.com/theaidenlab/juicebox/wiki/Creating-.hic-files-with-pre"><img src="https://github.com/theaidenlab/juicebox/wiki/images/pre.png" width=100/></a><a href=""><img src="https://github.com/theaidenlab/juicebox/wiki/images/hic_files_live.png" width=100 /></a>
 
 1. [What is Juicebox?]()
 2. [Juicebox Quick Start](#juicebox-quick-start)
