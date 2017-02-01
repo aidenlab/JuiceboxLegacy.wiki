@@ -1,4 +1,4 @@
-# Juicebox
+# [Juicebox](https://github.com/theaidenlab/juicebox/wiki/)
 * [Download](https://github.com/theaidenlab/juicebox/wiki/Download)
 * [Quick Start Guide](https://github.com/theaidenlab/juicebox/wiki#juicebox-quick-start)
 * [Tutorial](https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial)  
