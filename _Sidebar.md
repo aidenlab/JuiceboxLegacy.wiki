@@ -1,6 +1,6 @@
 # [Juicebox](Home)
 * [Download](Download)
-* [Visualization Quick Start](Juicebox-Quick-Start)
+* [Visualization Quick Start](Visualization-Quick-Start)
 * [Visualization Tutorial](Visualization)  
 * [Tools Quick Start Guide](Juicebox-Tools-Quick-Start)
 * [Juicebox Pre](Juicebox-Pre)
