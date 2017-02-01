@@ -2,7 +2,9 @@
 * [Download](Download)
 * [Visualization Quick Start](Visualization-Quick-Start)
 * [Visualization Tutorial](Visualization)
+
 ---
+
 * [Tools Quick Start](Juicebox-Tools-Quick-Start)
 * [Juicebox Pre](Juicebox-Pre)
 * [Data Extraction](Data-Extraction)
