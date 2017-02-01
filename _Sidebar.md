@@ -1,8 +1,9 @@
-# [Juicebox](Home)
+# [Home](Home)
 * [Download](Download)
 * [Visualization Quick Start](Visualization-Quick-Start)
 * [Visualization Tutorial](Visualization)  
-* [Tools Quick Start Guide](Juicebox-Tools-Quick-Start)
+
+* [Tools Quick Start](Juicebox-Tools-Quick-Start)
 * [Juicebox Pre](Juicebox-Pre)
 * [Data Extraction](Data-Extraction)
 * [Feature Annotation](Feature-Annotation)
