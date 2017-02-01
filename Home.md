@@ -10,7 +10,7 @@ Juicebox is analysis and visualization software for Hi-C experiments. Using Juic
 
 # Getting Started #
 * Check out our [Juicebox](Juicebox-Quick-Start) and [Juicebox tools](Juicebox-Tools-Quick-Start) quick start guides
-* Create your own .hic files with [Juicebox Pre](Pre) in the Juicebox tools
+* Create your own .hic files with [Juicebox Pre](Juicebox-Pre) in the Juicebox tools
 * Visualize your data by following our [tutorial](Tutorial)
 * [Annotate features](Feature-annotation) using 
   * [Arrowhead](Arrowhead) for contact domains
