@@ -1,5 +1,4 @@
-# Juicebox Quick Start 
-1. Start by downloading Juicebox for [Windows](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe), [Mac](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg), or simply the [jar](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar). Also available [here](http://www.aidenlab.org/juicebox/).
+1. Start by downloading Juicebox for [Windows](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.exe), [Mac](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg), or simply the [jar](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar). Also available [here](Download).
 2. Watch the video:
 
    <a href="http://www.youtube.com/watch?feature=player_embedded&v=xjNXyeUSfZM" target="_blank"><img src="http://img.youtube.com/vi/xjNXyeUSfZM/0.jpg" alt="Juicebox quick start video" width="400"  border="10" /></a>
