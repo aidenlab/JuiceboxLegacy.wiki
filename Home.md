@@ -1,6 +1,5 @@
-<img src="https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png" width="100%" alt="Overview" usemap="#mymap">
-
-
+# Juicebox #
+<img src="https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png" width="100%" alt="Overview">
 
 1. [What is Juicebox?]()
 2. [Juicebox Quick Start](#juicebox-quick-start)
