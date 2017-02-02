@@ -29,7 +29,7 @@ MyHiCMap/
    ...
    X/
 ```
-Then your Pearsons maps should be named "pearson_*size*_*norm*.bin"
+Then your Pearsons maps should be named "pearson_*resolution*_*norm*.bin"
 For example:
 
 ```
