@@ -4,7 +4,7 @@ The data file formats used in the Juicer / Juicebox / Straw ecosystem are descri
 The .hic file is a highly compressed binary file that stores contact matrices
 from multiple resolutions in a clever way, allowing random access. To create
 a .hic file, use [Juicebox Pre](Juicebox-Pre). To extract data from a .hic
-file, use [Dump](Dump); or access the data directly with the [Straw API](http://github.com/theaidenlab/straw/wiki)
+file, use [Dump](Data-Extraction); or access the data directly with the [Straw API](http://github.com/theaidenlab/straw/wiki)
 All of the [Feature Annotation](Feature-Annotation) 
 algorithms operate directly on .hic files. [Juicebox](Visualization) uses the
 fast querying capabilites of .hic files to make it possible to zoom in and out
