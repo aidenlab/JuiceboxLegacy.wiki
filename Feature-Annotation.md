@@ -1,5 +1,0 @@
-* (Arrowhead)[Arrowhead] 
-* (HiCCUPS)[HiCCUPS]
-* (MotifFinder)[MotifFinder]
-* (Pearsons)[Pearsons]
-* (Eigenvector)[Eigenvector]
