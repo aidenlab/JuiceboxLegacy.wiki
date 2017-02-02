@@ -10,7 +10,7 @@ algorithms operate directly on .hic files. [Juicebox](Visualization) uses the
 fast querying capabilites of .hic files to make it possible to zoom in and out
 of many different resolutions quickly. 
 
-The .hic file format is described extensively in [Durand &nbsp; Shamim et al., 2016](http://www.cell.com/cell-systems/abstract/S2405-4712(16)30219-8). You can
+The .hic file format is described extensively in [Durand and Shamim et al., 2016](http://www.cell.com/cell-systems/abstract/S2405-4712(16)30219-8). You can
 look at [this table](http://www.cell.com/cms/attachment/2078691992/2071115658/mmc2.xlsx) from the supplementary materials to get the exact specification, or at [this document](https://github.com/theaidenlab/juicebox/blob/master/HiC_format_v8.docx).
 
 # Hi-C contacts #
