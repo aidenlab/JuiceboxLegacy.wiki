@@ -1,4 +1,4 @@
-The eigenvector can be used to delineate compartments in Hi-C data at coarse resolution. The eigenvector is the first principal component of the [Pearson's](Pearsons) matrix.
+The eigenvector can be used to delineate compartments in Hi-C data at coarse resolution; the sign of the eigenvector typically indicates the compartment. The eigenvector is the first principal component of the [Pearson's](Pearsons) matrix.
 
 # Usage #
 ```
