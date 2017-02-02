@@ -29,10 +29,10 @@ MyHiCMap/
    ...
    X/
 ```
-Then your Pearsons maps should be named "pearson_*resolution*_*norm*.bin"
+Then your Pearsons maps should be named "pearsons_*resolution*_*norm*.bin"
 For example:
 
 ```
 ./juicebox pearsons VC HIC001.hic 3 BP 100000 3/pearsons_100000_VC.bin
 ```
-This will calculate the Pearson's correlation matrix of the Observed/Expected of chromosome 3, VC normalized, at 100KB resolution.  The resulting dense matrix will be stored in the binary file pearsons_100Kb.bin in block format. This file should be saved in the folder "3", for chromosome 3.
+This will calculate the Pearson's correlation matrix of the Observed/Expected of chromosome 3, VC normalized, at 100KB resolution.  The resulting dense matrix will be stored in the binary file pearsons_100000_VC.bin in block format. This file should be saved in the folder "3", for chromosome 3.
