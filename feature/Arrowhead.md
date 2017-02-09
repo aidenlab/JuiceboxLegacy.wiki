@@ -4,7 +4,7 @@
 
 This is the usage that most users will likely use (more detailed usage [below](#detailed-usage)):
 ```
-arrowhead <HiC file(s)> <output_file>
+arrowhead <HiC file> <output_file>
 ```
 
 Upon a successful run of HiCCUPS (depending on parameters used), the outputDirectory will contain something similar to:
@@ -37,7 +37,7 @@ Default parameters for arrowhead described [below](#defaults).
 ##Detailed Usage##
 ```
 arrowhead [-c chromosome(s)] [-m matrix size] [-r resolution] 
-		[-k normalization (NONE/VC/VC_SQRT/KR)] <HiC file(s)> 
+		[-k normalization (NONE/VC/VC_SQRT/KR)] <HiC file> 
 		<output_file> [feature_list] [control_list]
 ```
 

@@ -41,7 +41,7 @@ This command will run HiCCUPS on chromosome 22 of GM12878 using [default paramet
 hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
 		[-k normalization (NONE/VC/VC_SQRT/KR)] [-f fdr] 
 		[-p peak width] [-i window] [-t thresholds] 
-		[-d centroid distances] <HiC file(s)> <outputDirectory> 
+		[-d centroid distances] <HiC file> <outputDirectory> 
 ```
 The required arguments are: 
 
