@@ -43,7 +43,7 @@ chrX   85000000   89000000   chrX   85000000   89000000   0,255,0   My green reg
 chrX   90000000   99100000   chrX   90000000   99100000   0,0,255   My blue region
 ```
 
-Saving the example as a text file and loading to Juicebox will show the following result:
+Save the example as a text file. Load it into Juicebox by going to *Annoations>Load Basic Annotations...>Add 2D...*. You should see the following result:
 
 <img width=400 height=315 class="centered" src="images/navigation/image018.png" alt=""/>
 

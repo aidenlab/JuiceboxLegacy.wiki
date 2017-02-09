@@ -20,6 +20,7 @@ Upon a successful run of HiCCUPS (depending on parameters used), the outputDirec
 .../outputDirectory/postprocessed_pixels_5000 (clustered pixels for each resolution)
 
 ```
+The merged_loops file uses [this format](#loop-list-content).
 
 ###Examples###
 NOTE: HiCCUPS will choose appropriate defaults for HiC files if no specifications are given
@@ -41,7 +42,7 @@ This command will run HiCCUPS on chromosome 22 of GM12878 using [default paramet
 hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
 		[-k normalization (NONE/VC/VC_SQRT/KR)] [-f fdr] 
 		[-p peak width] [-i window] [-t thresholds] 
-		[-d centroid distances] <HiC file> <outputDirectory> 
+		[-d centroid distances] <HiC file> <outputDirectory> [specified_loop_list]
 ```
 The required arguments are: 
 
@@ -49,6 +50,7 @@ The required arguments are:
 * &lt;outputDirectory>: Directory containing final merged list of all loops found by HiCCUPS. Can be visualized directly in Juicebox as a [2D annotation](Annotations#adding-2d-annotations). By default, various values critical to the HICCUPS algorithm are saved as attributes for each loop found. These can be disabled using the suppress flag below. Intermediate files created by HiCCUPS (raw pixels from GPU, clustered pixels for each resolution, and FDR thresholds) will also be saved in this directory.
 
 The optional arguments are: 
+* `specified_loop_list <Loop List>` is an optional positional argument which should point to a [Juicebox formatted loop list](Annotations#adding-2d-annotations). HiCCUPS will then return enrichments for these specified loops.
 * `-m <int>` Maximum size of the submatrix within the chromosome passed on to GPU (Must be an even number greater than 40 to prevent issues from running the CUDA kernel). The upper limit will depend on your GPU. Dedicated GPUs should be able to use values such as 500, 1000, or 2048 without trouble. Integrated GPUs are unlikely to run sizes larger than 90 or 100. Matrix size will not effect the result, merely the time it takes for hiccups. Larger values (with a dedicated GPU) will run fastest. 
 * `-c <String(s)>` Chromosome(s) on which HiCCUPS will be run. The number/letter for the chromosome can be used with or without appending the "chr" string. Multiple chromosomes can be specified using commas (e.g. 1,chr2,X,chrY) 
 * `-r <int(s)>` Resolution(s) for which HiCCUPS will be run. Multiple resolutions can be specified using commas (e.g. 25000,10000,5000). Due to the nature of DNA looping, it is unlikely that loops will be found at lower resolutions (i.e. 50kB or 100kB) IMPORTANT: if multiple resolutions are used, the flags below can be configured so that different parameters are used for the different resolutions. 
@@ -78,7 +80,7 @@ to achieve the same results.
 
 ###Defaults###
 
-These are the default parameters in for HiCCUPS described with all the available flags, as described in <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">Rao and Huntley et al. Cell 2014</a>.
+These are the default parameters in for HiCCUPS described with all the available flags, as described in <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">Rao, Huntley et al. Cell 2014</a>.
 
 Medium resolution maps: 
 ```
@@ -106,5 +108,30 @@ High resolution maps:
 -d 20000,20000,50000
 ```
 
+###Loop List Content###
 
+The merged loop list created by HiCCUPS will start with a header line, followed by a line for every loop. By default, the file should contain 20 fields per line in the following format:
 
+```
+chromosome1    x1    x2    chromosome2    y1    y2    color    observed
+		expected_bottom_left    expected_donut    expected_horizontal    expected_vertical    
+		fdr_bottom_left    fdr_donut    fdr_horizontal    fdr_vertical    
+		number_collapsed    centroid1    centroid2    radius
+```
+
+Note: If you also run Motif Finder, [additional fields](MotifFinder#Result) will be created.
+
+Explanations of the 20 fields are as follows:
+* chromosome = the chromosome that the loop is located on
+* x1,x2 = the coordinates of the upstream locus corresponding to the peak pixel
+* y1,y2 = the coordinates of the downstream locus corresponding to the peak pixel
+* color = the color that the feature will be rendered as if loaded in Juicebox
+* observed = the raw observed counts at the peak pixel
+* expected_[bottom_left, donut, horizontal, vertical] = the expected counts calculated using the [bottom_left, donut, horizontal, vertical] filter
+* fdr_[bottom_left, donut, horizontal, vertical] = the q-value of the loop calculated using the [bottom_left, donut, horizontal, vertical] filter 
+* number_collapsed = the number of pixels that were clustered together as part of the loop call 
+* centroid1 = the upstream coordinate of the centroid of the cluster of pixels corresponding to the loop 
+* centroid2 = the downstream coordinate of the centroid of the cluster of pixels corresponding to the loop 
+* radius = the Euclidean distance from the centroid of the cluster of pixels to the farthest pixel in the cluster of pixels
+
+See section VI.a.5.iv of the Extended Experimental Procedures of <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">Rao, Huntley et al. Cell 2014</a> for more details.

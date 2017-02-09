@@ -12,7 +12,7 @@ The required arguments are:
 
 
 Optional arguments:
-* [custom_global_motif_list]: Motif list output using FIMO format (by default, Juicer will attempt to find the file from an online repository)
+* [custom_global_motif_list]: Motif list output using FIMO format (by default, Juicer will attempt to find the file from an online repository). Genomewide [FIMO](http://meme-suite.org/doc/fimo.html) motifs are available on [Box](https://bcm.app.box.com/v/juicerawsmirror) under `/opt/juicer/references/genomewide_ctcf_motif_fimo`.
 
 ##Examples##
 Assuming the following file structure is present:
@@ -29,3 +29,24 @@ Assuming the following file structure is present:
 motifs hg19 /path/to/local/bed/files gm12878_hiccups_loops.txt hg_19_custom_motif_list.txt
 ```
 This command will find motifs from hg_19_custom_motif_list.txt for the loops in gm12878_hiccups_loops.txt and save them to gm12878_hiccups_loops_with_motifs.txt. The CTCF, RAD21, and SMC3 BED files will be used together (i.e. intersected) to find unique motifs. Just the CTCF track will be used to infer best motifs.
+
+##Result##
+
+Motif Finder will create a new file looplist_with_motifs.txt, which will add 10 fields for each loop in the loop list. See original loop list fields [here](HiCCUPS#loop-list-content).
+
+The additional fields use the following format:
+```
+motif_x1    motif_x2    sequence1    orientation1    uniqueness1    
+		motif_y1    motif_y2    sequence2    orientation2    uniqueness2
+```
+
+Explanations of each field are as follows:
+* motif_x1,x2 = the start and end coordinates of the localized CTCF motif within the upstream loop anchor
+* sequence1 = the sequence of the localized CTCF motif within the upstream loop anchor
+* orientation1 = the orientation of the localized CTCF motif within the upstream loop anchor; p’ if the motif sequence is on the forward strand and ’n’ if the motif sequence is on the reverse strand
+* uniqueness1 = whether the localized CTCF motif within the upstream loop anchor was uniquely called (‘u’) or inferred based on the convergent orientation principle (‘i’)
+* motif_y1,y2; sequence2; orientation2; and uniqueness2 are the same as above except for the downstream loop anchor.
+
+If the fields are ‘NA’ that indicates that we were unable to localize the anchor to a single CTCF motif.
+
+See Section VI.e.7 of the Extended Experimental Procedures of <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">Rao, Huntley et al. Cell 2014</a> for more details.
