@@ -119,7 +119,7 @@ chromosome1    x1    x2    chromosome2    y1    y2    color    observed
 		number_collapsed    centroid1    centroid2    radius
 ```
 
-Note: If you also run Motif Finder, [additional fields](MotifFinder#Result) will be created.
+Note: If you also run Motif Finder, [additional fields](MotifFinder#result) will be created.
 
 Explanations of the 20 fields are as follows:
 * chromosome = the chromosome that the loop is located on
