@@ -20,6 +20,7 @@ Upon a successful run of HiCCUPS (depending on parameters used), the outputDirec
 
 ```
 
+###Examples###
 NOTE: HiCCUPS will choose appropriate defaults for HiC files if no specifications are given
 
 ```
@@ -71,7 +72,7 @@ hiccups -m 500 -r 5000,10000 -c 22 HIC006.hic all_hiccups_loops
 to achieve the same results.
 
 
-##Defaults##
+###Defaults###
 
 These are the default parameters in for HiCCUPS described with all the available flags, as described in <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">Rao and Huntley et al. Cell 2014</a>.
 
