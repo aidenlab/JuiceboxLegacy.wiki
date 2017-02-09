@@ -1,7 +1,8 @@
-# [Home](Home)
+# [Juicebox]
+* [Introduction](Home)
 * [Download](Download)
-* [Visualization Quick Start](Visualization-Quick-Start)
-* [Visualization Tutorial](Visualization)
+* [Quick Start](Visualization-Quick-Start)
+* [Juicebox Tutorial](Visualization)
   * [Getting Oriented](https://github.com/theaidenlab/juicebox/wiki/Visualization#getting-oriented)  
   * [Loading Maps (the File menu)](https://github.com/theaidenlab/juicebox/wiki/LoadingMaps#loading-maps-the-file-menu)
     * [Open](https://github.com/theaidenlab/juicebox/wiki/LoadingMaps#open) 
@@ -46,17 +47,6 @@
   * [Bookmarks](https://github.com/theaidenlab/juicebox/wiki/Bookmarks#bookmarks)
     * [Loading Location](https://github.com/theaidenlab/juicebox/wiki/Bookmarks#loading-location)
     * [Save State](https://github.com/theaidenlab/juicebox/wiki/Bookmarks#save-state)
----
-* [Tools Quick Start](Juicebox-Tools-Quick-Start)
-* [Juicebox Pre](Juicebox-Pre)
-* [Data Extraction](Data-Extraction)
-* [Feature Annotation](Feature-Annotation)
-  * [Arrowhead](Arrowhead)
-  * [HiCCUPS](HiCCUPS)
-  * [MotifFinder](MotifFinder)
-  * [APA](APA)
-  * [Pearsons](Pearsons)
-  * [Eigenvector](Eigenvector)
 
 # General
 * [Compile / Contribute](Compile-:-Contribute)

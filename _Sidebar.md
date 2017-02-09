@@ -1,20 +1,8 @@
-# [Home](Home)
+# Juicebox
+* [Introduction](Home)
 * [Download](Download)
-* [Visualization Quick Start](Visualization-Quick-Start)
-* [Visualization Tutorial](Visualization)
-
----
-
-* [Tools Quick Start](Juicebox-Tools-Quick-Start)
-* [Juicebox Pre](Juicebox-Pre)
-* [Data Extraction](Data-Extraction)
-* [Feature Annotation](Feature-Annotation)
-  * [Arrowhead](Arrowhead)
-  * [HiCCUPS](HiCCUPS)
-  * [MotifFinder](MotifFinder)
-  * [APA](APA)
-  * [Pearsons](Pearsons)
-  * [Eigenvector](Eigenvector)
+* [Quick Start](Visualization-Quick-Start)
+* [Juicebox Tutorial](Visualization)
 
 # General
 * [Compile / Contribute](Compile-:-Contribute)
