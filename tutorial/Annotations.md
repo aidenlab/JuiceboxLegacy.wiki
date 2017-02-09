@@ -45,7 +45,7 @@ chrX   90000000   99100000   chrX   90000000   99100000   0,0,255   My blue regi
 
 Saving the example as a text file and loading to Juicebox will show the following result:
 
-<img width=224 height=216 class="centered" src="images/navigation/image018.png" alt=""/>
+<img width=400 height=315 class="centered" src="images/navigation/image018.png" alt=""/>
 
 Note:
 

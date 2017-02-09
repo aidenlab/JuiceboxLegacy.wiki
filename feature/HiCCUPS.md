@@ -1,7 +1,42 @@
 #Finding Chromatin Loops (HiCCUPS)#
-##Usage##
+
+##Quick Description##
+
+This is probably the usage that you will need to use (more detailed usage [below](Detailed-Usage)):
 ```
-hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] [-k normalization (NONE/VC/VC_SQRT/KR)] [-f fdr] [-p peak width] [-i window] [-t thresholds] [-d centroid distances] <HiC file(s)> <outputLoopsList> 
+hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] <HiC file(s)> <outputDirectory> 
+```
+
+Upon a successful run of HiCCUPS (depending on parameters used), the outputDirectory will contain something similar to:
+```
+.../outputDirectory/
+.../outputDirectory/merged_loops (the final looplist - this is likely all that you'll need)
+.../outputDirectory/enriched_pixels_10000
+.../outputDirectory/enriched_pixels_5000 (contains raw enriched pixels from GPU)
+.../outputDirectory/fdr_thresholds_10000 
+.../outputDirectory/fdr_thresholds_5000 (threshold values used to calculate enrichment)
+.../outputDirectory/postprocessed_pixels_10000
+.../outputDirectory/postprocessed_pixels_5000 (clustered pixels for each resolution)
+
+```
+
+NOTE: HiCCUPS will choose appropriate defaults for HiC files if no specifications are given
+
+```
+hiccups HIC006.hic hiccups_results
+```
+
+This command will run HiCCUPS on HIC006 and save all found loops in the hiccups_results folder. It will check the density of the Hi-C map to determine appropriate parameters for running HiCCUPS on the provided .hic file.
+
+```
+hiccups -m 1024 -r 5000,10000 -c 22 HIC006.hic hiccups_results
+```
+
+This command will run HiCCUPS on chromosome 22 of HIC006 using [default parameters](Defaults) for 5kB and 10kB resolutions. The results will be merged and saved in the hiccups_results folder. The GPU will use matrix slices of size 1024x1024 (likely speeding up the computation on a dedicated GPU).
+
+##Detailed Usage##
+```
+hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] [-k normalization (NONE/VC/VC_SQRT/KR)] [-f fdr] [-p peak width] [-i window] [-t thresholds] [-d centroid distances] <HiC file(s)> <outputDirectory> 
 ```
 The required arguments are: 
 
@@ -19,17 +54,36 @@ The optional arguments are:
 * `-t <floats>` Thresholds for merging loop lists of different resolutions. Four values must be given, separated by commas (e.g. 0.02,1.5,1.75,2). These thresholds (in order) represent: > threshold allowed for sum of FDR values of the horizontal, vertical, donut, and bottom left filters (an accepted loop must stay below this threshold) > threshold ratio that both the horizontal and vertical filters must exceed > threshold ratio that both the donut and bottom left filters must exceed > threshold ratio that at least one of the donut and bottom left filters must exceed 
 * `-d <ints>` Distances used for merging nearby pixels to a centroid. Different distances can be used for each resolution using commas. (e.g "-r 5000,10000 -d 20000,21000” would merge pixels within 20kB of each other at 5kB resolution and within 21kB at 10kB resolution. 
 
-Defaults: 
+###Detailed Example###
+```
+hiccups -m 500 -r 5000,10000 -f 0.1,0.1 -p 4,2 -i 7,5 -d 20000,20000,0 -c 22 HIC006.hic all_hiccups_loops
+```
+
+This command will run HiCCUPS on chromosome 22 of HIC006 at 5kB and 10kB resolution using the following values: 
+* >5kB: fdr 10%, peak width 4, window width 7, and centroid distance 20kB 
+* >10kB: fdr 10%, peak width 2, window width 5, and centroid distance 20kB 
+The resulting merged loop list as well as intermediate results will be saved in the all_hiccups_loops folder. 
+
+Note that these are values used for generating the GM12878 loop list, and that we could have also simply called
+```
+hiccups -m 500 -r 5000,10000 -c 22 HIC006.hic all_hiccups_loops
+```
+to achieve the same results.
+
+
+##Defaults##
+
+These are the default parameters in for HiCCUPS described with all the available flags, as described in <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">Rao and Huntley et al. Cell 2014</a>.
 
 Medium resolution maps: 
 ```
 -m 512 
 -c (all chromosomes) 
--r 10000 
+-r 5000,10000,25000 
 -k KR 
--f .1 
--p 2 
--i 5 
+-f .1,.1,.1 
+-p 4,2,1 
+-i 7,5,3 
 -t 0.02,1.5,1.75,2 
 -d 20000,20000,50000 
 ```
@@ -47,21 +101,5 @@ High resolution maps:
 -d 20000,20000,50000
 ```
 
-##Examples##
-NOTE: HICCUPS will choose appropriate defaults for HiC files if no specifications are given
 
-```
-hiccups HIC006.hic all_hiccups_loops
-```
-
-This command will run HiCCUPS on HIC006 and save all found loops to the all_hiccups_loops files 
-
-```
-hiccups -m 500 -r 5000,10000 -f 0.1,0.1 -p 4,2 -i 7,5 -d 20000,20000,0 -c 22 HIC006.hic all_hiccups_loops
-```
-
-This command will run HiCCUPS on chromosome 22 of HIC006 at 5kB and 10kB resolution using the following values: 
-* >5kB: fdr 10%, peak width 4, window width 7, and centroid distance 20kB 
-* >10kB: fdr 10%, peak width 2, window width 5, and centroid distance 20kB 
-The resulting loop list will be merged and saved as all_hiccups_loops. Note that these are values used for generating the GM12878 loop list
 
