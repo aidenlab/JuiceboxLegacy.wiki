@@ -1,6 +1,4 @@
-# Loading Annotations (Annotations menu) #
-
-## Load basic annotations ##
+# Load basic annotations #
 
 Make sure you have a Hi-C map open. From the *Annotations* menu, click *Load Basic Annotations...*
 
