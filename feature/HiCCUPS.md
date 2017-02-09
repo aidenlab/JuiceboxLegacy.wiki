@@ -2,7 +2,7 @@
 
 ##Quick Description##
 
-This is probably the usage that you will need to use (more detailed usage [below](Detailed-Usage)):
+This is probably the usage that you will need to use (more detailed usage [below](#detailed-usage)):
 ```
 hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] <HiC file(s)> <outputDirectory> 
 ```
@@ -32,7 +32,7 @@ This command will run HiCCUPS on HIC006 and save all found loops in the hiccups_
 hiccups -m 1024 -r 5000,10000 -c 22 HIC006.hic hiccups_results
 ```
 
-This command will run HiCCUPS on chromosome 22 of HIC006 using [default parameters](Defaults) for 5kB and 10kB resolutions. The results will be merged and saved in the hiccups_results folder. The GPU will use matrix slices of size 1024x1024 (likely speeding up the computation on a dedicated GPU).
+This command will run HiCCUPS on chromosome 22 of HIC006 using [default parameters](#defaults) for 5kB and 10kB resolutions. The results will be merged and saved in the hiccups_results folder. The GPU will use matrix slices of size 1024x1024 (likely speeding up the computation on a dedicated GPU).
 
 ##Detailed Usage##
 ```
