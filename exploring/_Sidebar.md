@@ -28,6 +28,6 @@
   * [Bookmarks](Bookmarks)
 
 # General
-* [Compile / Contribute](Compile-:-Contribute)
+* [Compile or Contribute](Compile-or-Contribute)
 * [Citing Juicebox](Citing-Juicebox)
 * [FAQ](FAQ)
