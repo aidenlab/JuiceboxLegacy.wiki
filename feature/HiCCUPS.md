@@ -2,7 +2,7 @@
 
 ##Quick Description##
 
-This is probably the usage that you will need to use (more detailed usage [below](#detailed-usage)):
+This is the usage that most users will likely use (more detailed usage [below](#detailed-usage)):
 ```
 hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
 		<HiC file(s)> <outputDirectory> 
@@ -11,7 +11,7 @@ hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)]
 Upon a successful run of HiCCUPS (depending on parameters used), the outputDirectory will contain something similar to:
 ```
 .../outputDirectory/
-.../outputDirectory/merged_loops (the final looplist - this is likely all that you'll need)
+.../outputDirectory/merged_loops (the final looplist - this is likely what you'll use)
 .../outputDirectory/enriched_pixels_10000
 .../outputDirectory/enriched_pixels_5000 (contains raw enriched pixels from GPU)
 .../outputDirectory/fdr_thresholds_10000 
