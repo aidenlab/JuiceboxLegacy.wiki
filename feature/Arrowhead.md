@@ -4,8 +4,7 @@
 
 This is the usage that most users will likely use (more detailed usage [below](#detailed-usage)):
 ```
-hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
-		<HiC file> <outputDirectory> 
+arrowhead <HiC file(s)> <output_file>
 ```
 
 Upon a successful run of HiCCUPS (depending on parameters used), the outputDirectory will contain something similar to:
