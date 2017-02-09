@@ -7,6 +7,7 @@
   * [Editing Annotations](Annotations)
   * [Exploring the Data](ExploringData)
   * [Bookmarks](Bookmarks)
+
 # General
 * [Compile / Contribute](Compile-:-Contribute)
 * [Citing Juicebox](Citing-Juicebox)
