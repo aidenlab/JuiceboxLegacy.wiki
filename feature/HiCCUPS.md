@@ -5,7 +5,7 @@
 This is the usage that most users will likely use (more detailed usage [below](#detailed-usage)):
 ```
 hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
-		<HiC file(s)> <outputDirectory> 
+		<HiC file> <outputDirectory> 
 ```
 
 Upon a successful run of HiCCUPS (depending on parameters used), the outputDirectory will contain something similar to:
@@ -25,16 +25,16 @@ Upon a successful run of HiCCUPS (depending on parameters used), the outputDirec
 NOTE: HiCCUPS will choose appropriate defaults for HiC files if no specifications are given
 
 ```
-hiccups HIC006.hic hiccups_results
+hiccups local/folder/HIC006.hic local/folder/hiccups_results
 ```
 
 This command will run HiCCUPS on HIC006 and save all found loops in the hiccups_results folder. It will check the density of the Hi-C map to determine appropriate parameters for running HiCCUPS on the provided .hic file.
 
 ```
-hiccups -m 1024 -r 5000,10000 -c 22 HIC006.hic hiccups_results
+hiccups -m 1024 -r 5000,10000 -c 22 https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined_30.hic hiccups_results
 ```
 
-This command will run HiCCUPS on chromosome 22 of HIC006 using [default parameters](#defaults) for 5kB and 10kB resolutions. The results will be merged and saved in the hiccups_results folder. The GPU will use matrix slices of size 1024x1024 (likely speeding up the computation on a dedicated GPU).
+This command will run HiCCUPS on chromosome 22 of GM12878 using [default parameters](#defaults) for 5kB and 10kB resolutions. The results will be merged and saved in the hiccups_results folder. The GPU will use matrix slices of size 1024x1024 (likely speeding up the computation on a dedicated GPU).
 
 ##Detailed Usage##
 ```
@@ -45,8 +45,8 @@ hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)]
 ```
 The required arguments are: 
 
-* &lt;HiC file(s)>: Address of HiC file(s) which should end with ".hic". This is the file you will load into Juicebox. URLs or local addresses may be used. To sum multiple HiC Files together, use the '+' symbol between the addresses (no whitespace between addresses) 
-* &lt;outputDirectory>: Directory containing final merged list of all loops found by HiCCUPS. Can be visualized directly in Juicebox as a 2D annotation. By default, various values critical to the HICCUPS algorithm are saved as attributes for each loop found. These can be disabled using the suppress flag below. Intermediate files created by HiCCUPS (raw pixels from GPU, clustered pixels for each resolution, and FDR thresholds) will also be saved in this directory.
+* &lt;HiC file>: Address of HiC file which should end with ".hic". This is the file you will load into Juicebox. URLs or local addresses may be used. HiCCUPS should be run using MAPQ>30 hic files.
+* &lt;outputDirectory>: Directory containing final merged list of all loops found by HiCCUPS. Can be visualized directly in Juicebox as a [2D annotation](Annotations#adding-2d-annotations). By default, various values critical to the HICCUPS algorithm are saved as attributes for each loop found. These can be disabled using the suppress flag below. Intermediate files created by HiCCUPS (raw pixels from GPU, clustered pixels for each resolution, and FDR thresholds) will also be saved in this directory.
 
 The optional arguments are: 
 * `-m <int>` Maximum size of the submatrix within the chromosome passed on to GPU (Must be an even number greater than 40 to prevent issues from running the CUDA kernel). The upper limit will depend on your GPU. Dedicated GPUs should be able to use values such as 500, 1000, or 2048 without trouble. Integrated GPUs are unlikely to run sizes larger than 90 or 100. Matrix size will not effect the result, merely the time it takes for hiccups. Larger values (with a dedicated GPU) will run fastest. 
