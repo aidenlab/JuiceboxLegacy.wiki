@@ -1,5 +1,4 @@
-# Loading Maps (the File menu) #
-## Open ##
+# Open #
 From the *File* menu, clicking *Open* or *Open Control* will bring up a list of all of the Hi-C maps from our publications, including <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a>, as well as extant datasets from other labs (the Hi-C Data Archive).
 
 <img  class="centered" src="images/guide/open_file.png" title="Open file menu" /><br>
@@ -12,16 +11,16 @@ You can load a local file that lives on your hard drive using the *Local* button
 
 Load a control map after opening a map if you wish to see one map divided by another; more on this in the [Exploring the Data](https://github.com/theaidenlab/juicebox/wiki/Juicebox-Tutorial#exploring-the-data) section.
 
-## Filtering by name ##
+# Filtering by name #
 
 When choosing to load a HiC file under the Open File menu, you will notice a text box in the bottom right corner of the Open window. This is a case-sensitive search filter that allows you to search for HIC files by name or number. If a file contains the string that you search, a file path will be opened and the matching text will be highlighted in red. You are also able to search for multiple files by separating your searches with commas. If there is a match for the other files that you search for, the text will be highlighted in other colors.
 <img width="100%" class="centered" src="images/guide/multisearch.png" alt="pic of search/multi search"/>
 
-## Recent maps ##
+# Recent maps #
 
 The *Open Recent* menu will be populated with the maps you've opened most recently.
 
-## Dataset metrics ##
+# Dataset metrics #
 Once you've loaded a map, *Show Dataset Metrics* displays statistics about the map.  The *About Library* tab contains information about how the experiment was conducted.  The *Statistics* tab contains quality control statistics you can use to judge the quality of the library (see the Supplemental Materials of <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">our Cell paper</a> for more).
 
 <img src="images/guide/about.png" width="49%" title="About tab" /> <img src="images/guide/stats.png" width="49%" title="Statistics tab" />  The next tabs are different graphs with other ways to visualize the statistics.  The *Pair Type* graph has each pair type versus how far apart they are.  The *Restriction* tab contains the distance from the closest restriction enzyme site.  The *Intra vs Distance* is a cumulative sum of the reads versus the distance between them.  The *MapQ* tab is a histogram of the reads at different MapQ thresholds. 
@@ -30,11 +29,11 @@ Once you've loaded a map, *Show Dataset Metrics* displays statistics about the m
 <img src="images/guide/intra.png" width="45%"  title="Intra vs Distance tab" /> 
 <img src="images/guide/mapq.png" width="45%"  title="MapQ tab" />
 
-## Export data ##
+# Export data #
 
 Export data from the map by selecting *Export Data*.  You can choose what to export and where to save it.  For big, dense matrices, this could take a long time.
 
-## Changing the menu ##
+# Changing the menu #
 You can create your own menu by creating a properties file and typing `F10` to load it.  The default properties file is http://hicfiles.tc4ga.com/juicebox.properties  
 
 Here are some lines from the properties file:
