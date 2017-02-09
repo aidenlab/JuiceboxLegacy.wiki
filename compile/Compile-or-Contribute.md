@@ -15,11 +15,6 @@ To launch the Juicebox application from command line, type
 ```java 
 java -Xms512m -Xmx2048m -jar Juicebox.jar
 ```
-To launch the command line tools, run the shell script [juicebox](https://github.com/theaidenlab/juicer/blob/master/UGER/scripts/juicebox) on Unix or
-MacOS or type
-```java 
-java -Xms512m -Xmx2048m -jar juicebox_tools.jar
-```
 
 Note that the name of the command line tools jar might change depending on the version you downloaded and the name given in the `build.xml` file.
 
