@@ -1,4 +1,4 @@
-# [Juicebox]
+# Juicebox
 * [Introduction](Home)
 * [Download](Download)
 * [Quick Start](Visualization-Quick-Start)
