@@ -4,7 +4,8 @@
 
 This is probably the usage that you will need to use (more detailed usage [below](#detailed-usage)):
 ```
-hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] <HiC file(s)> <outputDirectory> 
+hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
+		<HiC file(s)> <outputDirectory> 
 ```
 
 Upon a successful run of HiCCUPS (depending on parameters used), the outputDirectory will contain something similar to:
@@ -37,7 +38,10 @@ This command will run HiCCUPS on chromosome 22 of HIC006 using [default paramete
 
 ##Detailed Usage##
 ```
-hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] [-k normalization (NONE/VC/VC_SQRT/KR)] [-f fdr] [-p peak width] [-i window] [-t thresholds] [-d centroid distances] <HiC file(s)> <outputDirectory> 
+hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
+		[-k normalization (NONE/VC/VC_SQRT/KR)] [-f fdr] 
+		[-p peak width] [-i window] [-t thresholds] 
+		[-d centroid distances] <HiC file(s)> <outputDirectory> 
 ```
 The required arguments are: 
 
