@@ -61,3 +61,5 @@ The item is the actual .hic map.
 key = parent_key, text_to_be_displayed, URL_or_file_location
 ```
 For MAPQ > 30 maps, Juicebox searches for the same filename but with `_30.hic` as the extension; so for the primary+replicate example above, Juicebox searches for `https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined_30.hic` when MAPQ > 30 is selected.
+
+Let's try [loading annotations](Annotations) next.

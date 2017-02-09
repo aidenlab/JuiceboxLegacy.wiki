@@ -130,3 +130,5 @@ Individual annotations can be deleted by right clicking an annotation and going 
 A set of hand annotations can be exported by going to *Annotations* → *Hand Annotations* → *Export...* 
 
 Exported annotations can be loaded as a basic 2D annotation, by selecting the file by going to *Annotations* → *Load Basic Annotations...* → *Add 2D...*
+
+Let's see some more features for [exploring the map](ExploringData).
