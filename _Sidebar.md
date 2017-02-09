@@ -1,7 +1,6 @@
 # Juicebox
-* [Introduction](Home)
+* [Introduction and Quick Start](Home)
 * [Download](Download)
-* [Quick Start](Visualization-Quick-Start)
 * [Juicebox Tutorial](Visualization)
   * [Getting Oriented](Visualization#getting-oriented)  
   * [Loading Maps (the File menu)](LoadingMaps)
