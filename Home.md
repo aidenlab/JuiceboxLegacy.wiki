@@ -1,11 +1,11 @@
 # Juicebox #
 <img src="https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png" width="100%" alt="Overview">
 
-Juicebox is analysis and visualization software for Hi-C experiments. Using Juicebox, you can
-* visualize Hi-C experiments together with genes, other Seq data, two dimensional features (loops/domains), and more
-* create your own .hic files from your own data to analyze and visualize
-* explore published Hi-C experiments, via visualization or by extracting the contact map information
-* automatically annotate peaks and contact domains 
+Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
+* visualize Hi-C maps by zooming in and out over many magnitudes of resolution in real time
+* compare Hi-C maps alongside ENCODE tracks, genes, other Seq data, two dimensional features (loops/domains), and other Hi-C maps
+* explore a large archive of published Hi-C experiments
+* visualize your own Hi-C data by creating your map using [Juicer tools](https://github.com/theaidenlab/juicer/wiki/Pre) and loading it in Juicebox
 * ...and more!
 
 # Quick Start #
