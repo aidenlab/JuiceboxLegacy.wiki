@@ -37,5 +37,5 @@ Juicebox is analysis and visualization software for Hi-C experiments. Using Juic
 9. You can line up what you see in the heat map with the tracks. Right click on the heat map and select Enable straight edge. Then move around on the map to see the features lined up with the tracks. 
 
    <img src="https://github.com/theaidenlab/juicebox/wiki/images/straight_edge.png" alt="Straight edge">
-10. There are many more functions to explore in Juicebox -- enjoy!  Or try [our tutorial](Juicebox-tutorial) next.
+10. There are many more functions to explore in Juicebox -- enjoy!  Or try [our tutorial](Visualization) next.
 
