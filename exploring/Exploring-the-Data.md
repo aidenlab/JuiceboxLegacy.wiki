@@ -1,5 +1,3 @@
-# Exploring the Data #
-
 ## Navigating the map ##
 
 ###Chromosome drop down menu###
