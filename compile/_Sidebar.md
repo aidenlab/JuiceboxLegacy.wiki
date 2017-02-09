@@ -9,9 +9,7 @@
   * [Bookmarks](Bookmarks)
 
 # General
-* [Compile / Contribute](Compile-or-Contribute)
-
-* [Compile / Contribute](Compile-or-Contribute)
+* [Compile or Contribute](Compile-or-Contribute)
   * [Hardware and Software Requirements](Compile-or-Contribute#hardware-and-software-requirements)
   * [Running from the jar](Compile-or-Contribute#running-from-the-jar)
   * [Compiling Jars from Source Files](Compile-or-Contribute#compiling-jars-from-source-files)

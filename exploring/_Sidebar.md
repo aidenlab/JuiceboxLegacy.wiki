@@ -4,7 +4,7 @@
 * [Juicebox Tutorial](Visualization)
   * [Getting Oriented](Visualization#getting-oriented)  
   * [Loading Maps](Loading-Maps-(the-File-menu))
-  * [Annotations](Loading-Annotations-(the-Annotations-menu)) 
+  * [Annotations](Loading-Annotations-(Annotations-menu)) 
   * [Exploring the Data](Exploring-the-Data)
     * [Navigating the map](Exploring-the-Data#navigating-the-map)
       * [Chromosomes](Exploring-the-Data#chromosome-drop-down-menu)
