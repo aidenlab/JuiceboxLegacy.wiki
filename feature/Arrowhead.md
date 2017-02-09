@@ -6,19 +6,7 @@ This is the usage that most users will likely use (more detailed usage [below](#
 ```
 arrowhead <HiC file> <output_file>
 ```
-
-Upon a successful run of HiCCUPS (depending on parameters used), the outputDirectory will contain something similar to:
-```
-.../outputDirectory/
-.../outputDirectory/merged_loops (the final looplist - this is likely what you'll use)
-.../outputDirectory/enriched_pixels_10000
-.../outputDirectory/enriched_pixels_5000 (contains raw enriched pixels from GPU)
-.../outputDirectory/fdr_thresholds_10000 
-.../outputDirectory/fdr_thresholds_5000 (threshold values used to calculate enrichment)
-.../outputDirectory/postprocessed_pixels_10000
-.../outputDirectory/postprocessed_pixels_5000 (clustered pixels for each resolution)
-
-```
+Upon a successful run of Arrowhead, output_file will contain all the contact domains found along the diagonal.
 
 ###Examples###
 
