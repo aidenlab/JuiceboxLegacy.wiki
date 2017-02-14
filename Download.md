@@ -3,3 +3,5 @@
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg"><img src="images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg">Juicebox for Mac</a>
 
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar">Juicebox jar (Unix, Windows, etc.)</a>
+
+Juicebox requires Java: [download Java here](https://java.com/en/download/)
