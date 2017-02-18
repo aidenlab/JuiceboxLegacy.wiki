@@ -43,7 +43,25 @@ You can enlarge a region while locking the resolution by using the lock button i
 
 After opening a Hi-C map, load a second Hi-C map as a control to compare features in the two maps. From the *File* menu, click *Open control...* and select a second map from the list. The title of Juicebox will now show both the names of map and the control loaded. Using the *Show* combo box, select *Observed* to show the main map. Using the *Show* combo box, select *Control* to show the control map. Pressing `F1` (or `fn F1`) will switch between Observed and Control mode.
 
-Using the *Show* combo box, select *Observed/Control* to show differences between the maps.  You can also see the differences in *VS* mode, which will have the observed map below the diagonal and the control map above the diagonal.  *DIFF* subtracts the control from the observed.
+Using the *Show* combo box, select *VS* to view the maps side-by-side (GM12878 vs IMR90 - ADAMTS1 gene) with the observed map below the diagonal and the control map above the diagonal:
+
+<img width="100%" class=centered src="images/compare/vs.png" alt=""/>
+
+You can also view Observed/Expected for both maps side-by-side using *Observed/Expected (Observed vs Control)*
+
+<img width="100%" class=centered src="images/compare/oevs.png" alt=""/>
+
+Select *Observed/Control* to show relative enrichment between the maps.
+
+<img width="100%" class=centered src="images/compare/oc.png" alt=""/>
+
+You can also view *Observed-Control*.
+
+<img width="100%" class=centered src="images/compare/diff.png" alt=""/>
+
+It is also possible to view *Pearson (Observed vs Control)* for both maps, but only at available resolutions (here with GM12878 Paternal vs Maternal)
+
+<img width="100%" class=centered src="images/compare/pearsonvs.png" alt=""/>
 
 ##Multiple Maps##
 
