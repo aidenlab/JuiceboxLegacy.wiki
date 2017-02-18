@@ -117,11 +117,11 @@ Setting the values will adjust the color saturation of the heat map with in-betw
 
 before:	
 
-<img width="100%" class=centered src="images/navigation/image044.png" alt=""/>
+<img width="40%" class=centered src="images/navigation/image044.png" alt=""/>
 
 after
 
-<img width="100%" class=centered src="images/navigation/image046.png" alt=""/>
+<img width="40%" class=centered src="images/navigation/image046.png" alt=""/>
 
 ###Normalizations###
 
