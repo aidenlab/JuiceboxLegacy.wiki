@@ -18,20 +18,21 @@ You can use <code>alt</code> key + <code>click</code> and drag on the main map t
 
 ###Resolution slider###
 
-Use the resolution selector to choose zoom level. To switch between base-pair delimited resolutions and fragment-delimited resolutions, click on the blue *Resolution* label.
+Use the resolution selector to choose zoom level. To switch between base-pair delimited resolutions and fragment-delimited resolutions, click on the blue `Resolution` label.
 
 Alternatively, double-click on any area in the main map to zoom in.
 
 ###Goto Box###
 
-Use the *Goto Box* in the upper left corner, and choose a position for the X and Y axis. The format is:
-																			<center>
-chr:x1-x2:[BP Resolution]<br>
+Use the `Goto Box` in the upper left corner, and choose a position for the X and Y axis. The format is:
+
+```
+chr:x1-x2:[BP Resolution]
 chr1:39500001-39750000:250000
-</center>
+```
 
 The Resolution is optional. You can also right-click in the heat map and select copy position
-to clipboard. This will save the current position in the *Goto Box*. You can also search for a human or mouse gene using its official symbol (e.g. **HOXC9**).
+to clipboard. This will save the current position in the `Goto Box`. You can also search for a human or mouse gene using its official symbol (e.g. `HOXC9`).
 
 ###Superzoom###
 
@@ -41,25 +42,25 @@ You can enlarge a region while locking the resolution by using the lock button i
 
 ###Control Map###
 
-After opening a Hi-C map, load a second Hi-C map as a control to compare features in the two maps. From the *File* menu, click *Open control...* and select a second map from the list. The title of Juicebox will now show both the names of map and the control loaded. Using the *Show* combo box, select *Observed* to show the main map. Using the *Show* combo box, select *Control* to show the control map. Pressing `F1` (or `fn F1`) will switch between Observed and Control mode.
+After opening a Hi-C map, load a second Hi-C map as a control to compare features in the two maps. From the `File` menu, click `Open control...` and select a second map from the list. The title of Juicebox will now show both the names of map and the control loaded. Using the `Show` combo box, select `Observed` to show the main map. Using the `Show` combo box, select `Control` to show the control map. Pressing `F1` (or `fn F1`) will switch between Observed and Control mode.
 
-Using the *Show* combo box, select *VS* to view the maps side-by-side (GM12878 vs IMR90 - ADAMTS1 gene) with the observed map below the diagonal and the control map above the diagonal:
+Using the `Show` combo box, select `VS` to view the maps side-by-side (GM12878 vs IMR90 - ADAMTS1 gene) with the observed map below the diagonal and the control map above the diagonal:
 
 <img width="100%" class=centered src="images/compare/vs.png" alt=""/>
 
-You can also view Observed/Expected for both maps side-by-side using *Observed/Expected (Observed vs Control)*
+You can also view Observed/Expected for both maps side-by-side using `Observed/Expected (Observed vs Control)`
 
 <img width="100%" class=centered src="images/compare/oevs.png" alt=""/>
 
-Select *Observed/Control* to show relative enrichment between the maps.
+Select `Observed/Control` to show relative enrichment between the maps.
 
 <img width="100%" class=centered src="images/compare/oc.png" alt=""/>
 
-You can also view *Observed-Control*.
+You can also view `Observed - Control`.
 
 <img width="100%" class=centered src="images/compare/diff.png" alt=""/>
 
-It is also possible to view *Pearson (Observed vs Control)* for both maps, but only at available resolutions (here with GM12878 Paternal vs Maternal)
+It is also possible to view `Pearson (Observed vs Control)` side-by-side for both maps, but only at available resolutions (here with GM12878 Paternal vs Maternal)
 
 <img width="100%" class=centered src="images/compare/pearsonvs.png" alt=""/>
 
@@ -69,20 +70,20 @@ You can open multiple Juicebox windows simultaneously to compare regions. Juiceb
 
 ###Continuous Sync###
 
-Open a second session of Juicebox, and open a map. Arrange the maps side by side and choose a position on one of the maps. Right click the main map, and select *Continuous Sync*. The two Juicebox sessions will show the same position. The second map will track the location in the first map until the *Continuous Sync* option is toggled off.
+Open a second session of Juicebox, and open a map. Arrange the maps side by side and choose a position on one of the maps. Right click the main map, and select `Continuous Sync`. The two Juicebox sessions will show the same position. The second map will track the location in the first map until the `Continuous Sync` option is toggled off.
 
 ###Single Sync###
 
-If you are only interested in a single synchronization between the two maps, right-click the map and select *Single Sync*. This will cause the second Juicebox session to reposition to the location of the first, but will not continuously sync with the first session.
+If you are only interested in a single synchronization between the two maps, right-click the map and select `Single Sync`. This will cause the second Juicebox session to reposition to the location of the first, but will not continuously sync with the first session.
 
 ## Other functions ##
 ###Straight edge###
-Use the straight edge to highlight current mouse positions on the map and annotations. Right click on the main map, and select *Straight Edge* to toggle the feature on and off.
+Use the straight edge to highlight current mouse positions on the map and annotations. Right click on the main map, and select `Straight Edge` to toggle the feature on and off.
 
 <img width=227 height=270 class="centered" src="images/navigation/image034.png" alt=""/>
 
 ###Freeze hover text, copy###
-While the mouse hovers over the heat map, information about the position and map features appears in the information pane on the right side. In order to freeze that pane and copy the information, right click and toggle the *Freeze Hover Text* option.		
+While the mouse hovers over the heat map, information about the position and map features appears in the information pane on the right side. In order to freeze that pane and copy the information, right click and toggle the `Freeze Hover Text` option.		
 
 <img width=266 height=165 class="centered" src="images/navigation/image036.png" alt=""/>
 
@@ -94,13 +95,13 @@ Use the mouse to select the text in the information pane, and copy the data to t
 
 ###O/E, Pearson, Expected###
 
-From the menu bar, select the *Show* combo box. Besides the default *Observed* view, you can also display additional options. 
+From the menu bar, select the `Show` combo box. Besides the default `Observed` view, you can also display additional options. 
 
-The *Expected* view shows the expected reference map - increasing distance between loci decreases contact frequency.
+The `Expected` view shows the expected reference map - increasing distance between loci decreases contact frequency.
 
-The *Observed/Expected* view shows contacts as a ratio of the observed value map to the expected reference map.
+The `Observed/Expected` view shows contacts as a ratio of the observed value map to the expected reference map.
 
-The *Pearson* view shows patterns of correlation between loci.
+The `Pearson` view shows patterns of correlation between loci.
 
 ###Color slider###
 
@@ -108,7 +109,7 @@ Use the left and right handles of the color slider to set the minimum and maximu
 
 <img width=218 height=76 class="centered" src="images/navigation/image040.png" alt=""/>
 
-You can also click the *Color Range* label to set the minimum and maximum values using a dialog box.
+You can also click the `Color Range` label to set the minimum and maximum values using a dialog box.
 
 <img width=146 height=144 class="centered" src="images/navigation/image042.png" alt="">
 
