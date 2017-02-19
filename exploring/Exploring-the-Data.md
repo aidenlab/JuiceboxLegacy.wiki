@@ -129,4 +129,3 @@ The normalization tool gives you the option to choose between different normaliz
 
 <center><img width=182 height=149 src="images/navigation/image048.png" alt=""></center>
 
-For more information, read the supplemental materials of the <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">2014 Cell paper</a>.
