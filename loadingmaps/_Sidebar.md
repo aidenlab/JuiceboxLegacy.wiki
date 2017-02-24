@@ -7,7 +7,7 @@
     * [Open](Loading-Maps-(the-File-menu)#open) 
     * [Filtering by name](Loading-Maps-(the-File-menu)#filtering-by-name)  
     * [Recent maps](Loading-Maps-(the-File-menu)#recent-maps) 
-    * [Changing the menu](Juicebox-tutorial#changing-the-menu) 
+    * [Changing the menu](Loading-Maps-(the-File-menu)#changing-the-menu) 
     * [Dataset metrics](Loading-Maps-(the-File-menu)#dataset-metrics) 
     * [Export data](Loading-Maps-(the-File-menu)#export-data) 
   * [Annotations](Loading-Annotations-(Annotations-menu)) 
