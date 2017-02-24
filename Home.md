@@ -1,5 +1,5 @@
 # Juicebox #
-<img src="https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png" width="100%" alt="Overview">
+<img src="https://github.com/theaidenlab/juicebox/wiki/images/graphic_juicebox.png" width="100%" alt="Overview">
 
 Juicebox is visualization software for Hi-C experiments. Using Juicebox, you can
 * visualize Hi-C maps by zooming in and out over many magnitudes of resolution in real time
