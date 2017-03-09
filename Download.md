@@ -6,4 +6,4 @@
 
 Juicebox requires Java: [download Java here](https://java.com/en/download/)
 
-*On Windows, be sure to download 64-bit Java*: [direct link here](http://javadl.oracle.com/webapps/download/AutoDL?BundleId=218833_e9e7ea248e2c4826b92b3f075a80e441)
+**On Windows, be sure to download 64-bit Java**: [direct link here](http://javadl.oracle.com/webapps/download/AutoDL?BundleId=218833_e9e7ea248e2c4826b92b3f075a80e441)
