@@ -21,8 +21,6 @@ Below are links to the latest Dev version of Juicebox we use in our lab. These a
 
 ## Dev Version (1.6.1)
 
-Below are links to the latest Dev version of Juicebox we use in our lab. These are regularly updated with the latest features (annotation layers, VS mode, etc.). Due to active development, bugs may be encountered. Please email us or create a github issue for these bugs and we will fix them ASAP.
-
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicebox/Juicebox.1.6.1.exe"><img src="images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicebox/Juicebox.1.6.1.exe">Juicebox for Windows</a>
 
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicebox/Juicebox.1.6.1.dmg"><img src="images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicebox/Juicebox.1.6.1.dmg">Juicebox for Mac</a>
