@@ -7,6 +7,7 @@
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicebox/Juicebox.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicebox/Juicebox.jar">Juicebox jar (Unix, Windows, etc.)</a>
 
 Juicebox requires Java: [download Java here](https://java.com/en/download/)
+
 **On Windows, be sure to download 64-bit Java**: [direct link here](http://javadl.oracle.com/webapps/download/AutoDL?BundleId=218833_e9e7ea248e2c4826b92b3f075a80e441)
 
 ## Latest Dev Version (1.6.2)
