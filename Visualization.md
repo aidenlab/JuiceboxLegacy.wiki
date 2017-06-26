@@ -11,4 +11,4 @@
 
 5. **Information pane**.  When the mouse moves over the heat map, the text in the pane is updated with information about the specific Hi-C pixel.  When features are loaded on the map, detailed information about them appears here.
 
-Let's see how to [load a map](LoadingMaps) next.
+Let's see how to [load a map](Loading-Maps-(the-File-menu)) next.
