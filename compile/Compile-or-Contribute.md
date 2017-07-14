@@ -47,7 +47,9 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/
 
 ## Installing Apache Ant ##
-###Mac ###
+
+### Mac ###
+
   Ant should be installed on most Macs. To verify installation via the command
   prompt, type
     `ant -version`
@@ -60,11 +62,13 @@ brew install ant
   
   See [this Stackoverflow post](http://stackoverflow.com/questions/3222804/how-can-i-install-apache-ant-on-mac-os-x) for more details.
 
-###Windows###
+### Windows ###
+
   Installing Ant requires some minor changes to your system environment. Follow
   the instructions in [this article](http://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/).
 
-###Linux###
+### Linux ###
+
   In the command prompt, type
 ```
 sudo apt-get install ant
